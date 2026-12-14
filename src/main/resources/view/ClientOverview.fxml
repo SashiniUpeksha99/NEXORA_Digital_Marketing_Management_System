@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ClientOverviewController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="Your agency workspace" styleClass="page-title"/>
+        <Label text="A clear view of your campaigns, reviews and invoices." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children></children></FlowPane>
+    </children></HBox><FlowPane hgap="8" vgap="8"><children><Button text="Campaign performance" userData="ClientCampaignPerformance" onAction="#openPage" styleClass="secondary-button"/><Button text="Invoices" userData="ClientInvoices" onAction="#openPage" styleClass="secondary-button"/></children></FlowPane><FlowPane hgap="12" vgap="12"><children><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Active campaigns" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Waiting for your review" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Outstanding balance" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Campaign ROI" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox></children></FlowPane><FlowPane hgap="12" vgap="12"><children><VBox spacing="12" styleClass="role-card" prefWidth="620"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Review queue" styleClass="role-section-title"/><TableView minHeight="180" prefHeight="250" styleClass="role-table" VBox.vgrow="ALWAYS">
+      <columns><TableColumn text="Item" minWidth="80" prefWidth="110"/><TableColumn text="Version" minWidth="80" prefWidth="135"/><TableColumn text="Status" minWidth="80" prefWidth="110"/><TableColumn text="Action" minWidth="80" prefWidth="110"/></columns>
+      <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+      <placeholder><Label text="No items waiting for your review."/></placeholder>
+    </TableView></children></VBox><VBox spacing="12" styleClass="role-card" prefWidth="330"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Campaign snapshot" styleClass="role-section-title"/><Label text="Open your campaign details and view the latest performance report." wrapText="true" styleClass="role-muted"/><Button text="View campaigns" userData="ClientCampaigns" onAction="#openPage" styleClass="primary-button-user" style="-fx-text-fill: white;"/><Button text="View invoices" userData="ClientInvoices" onAction="#openPage" styleClass="secondary-button"/></children></VBox></children></FlowPane></children>
+  </VBox></content>
+</ScrollPane>

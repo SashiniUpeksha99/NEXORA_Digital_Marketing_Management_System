@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EditLeaveRequestFormController">
+      <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="12" styleClass="page-header">
+          <HBox alignment="CENTER_LEFT" spacing="12">
+              <VBox spacing="4" HBox.hgrow="ALWAYS">
+                  <Label styleClass="page-title" text="Edit Leave Request" />
+                  <Label styleClass="page-subtitle" text="Update the selected record. Fields marked * are required" wrapText="true" />
+              </VBox>
+          </HBox>
+          <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="16" VBox.vgrow="ALWAYS">
+              <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="14" VBox.vgrow="ALWAYS">
+                  <TabPane fx:id="tabForm" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+                      <tabs>
+                          <Tab text="General">
+                              <content>
+                                  <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="0">
+                                      <GridPane hgap="24" maxWidth="1.7976931348623157E308" vgap="14" VBox.vgrow="ALWAYS">
+                                          <columnConstraints>
+                                              <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" percentWidth="50.0" />
+                                              <ColumnConstraints hgrow="ALWAYS" maxWidth="1.7976931348623157E308" percentWidth="50.0" />
+                                          </columnConstraints>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                              <Label styleClass="field-label-add-user" text="Employee *" />
+                                              <ComboBox fx:id="cmbEmployee" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="Nethmi Jayawardena" styleClass="filter-combo-add-user">
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                 </ComboBox>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                              <Label styleClass="field-label-add-user" text="Leave Type *" />
+                                              <ComboBox fx:id="cmbLeaveType" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="Annual leave" styleClass="filter-combo-add-user">
+                                                  <items>
+                                                      <FXCollections fx:factory="observableArrayList">
+                                                          <String fx:value="Annual leave" />
+                                                          <String fx:value="Casual leave" />
+                                                          <String fx:value="Medical leave" />
+                                                          <String fx:value="No-pay leave" />
+                                                      </FXCollections>
+                                                  </items>
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                              </ComboBox>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1">
+                                              <Label styleClass="field-label-add-user" text="Start Date *" />
+                                              <DatePicker fx:id="dtpStartDate" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="05 Oct 2026" styleClass="date-field">
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                 </DatePicker>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1">
+                                              <Label styleClass="field-label-add-user" text="End Date *" />
+                                              <DatePicker fx:id="dtpEndDate" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="06 Oct 2026" styleClass="date-field">
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                 </DatePicker>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.hgrow="ALWAYS" GridPane.rowIndex="2">
+                                              <Label styleClass="field-label-add-user" text="Reason *" />
+                                              <TextArea fx:id="txaReason" maxWidth="1.7976931348623157E308" prefRowCount="3" promptText="Family commitment" styleClass="user-add-textarea" wrapText="true">
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                 </TextArea>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="3">
+                                              <Label styleClass="field-label-add-user" text="Available Balance" />
+                                              <TextField fx:id="txtAvailableBalance" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="8 days" styleClass="user-add-field">
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                 </TextField>
+                                          </VBox>
+                                          <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="3">
+                                              <Label styleClass="field-label-add-user" text="Approval Status" />
+                                              <ComboBox fx:id="cmbApprovalStatus" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="39.0" promptText="Submitted" styleClass="filter-combo-add-user">
+                                                  <items>
+                                                      <FXCollections fx:factory="observableArrayList">
+                                                          <String fx:value="Submitted" />
+                                                          <String fx:value="Approved" />
+                                                          <String fx:value="Rejected" />
+                                                          <String fx:value="Cancelled" />
+                                                      </FXCollections>
+                                                  </items>
+                                    <cursor>
+                                       <Cursor fx:constant="HAND" />
+                                    </cursor>
+                                              </ComboBox>
+                                          </VBox>
+                              <rowConstraints>
+                                 <RowConstraints />
+                                 <RowConstraints />
+                                 <RowConstraints />
+                                 <RowConstraints />
+                              </rowConstraints>
+                              <VBox.margin>
+                                 <Insets left="5.0" right="5.0" />
+                              </VBox.margin>
+                                      </GridPane>
+                                 <HBox alignment="CENTER_LEFT" spacing="12" styleClass="form-actions">
+                                     <Button fx:id="btnCancel" maxWidth="-Infinity" onAction="#cancelOnAction" prefWidth="120.0" styleClass="pagination-button" text="Cancel">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                                     <Label maxWidth="1.7976931348623157E308" styleClass="form-note" text="Changes are validated before saving." HBox.hgrow="ALWAYS" />
+                                     <Button fx:id="btnUpdate" maxWidth="-Infinity" onAction="#updateOnAction" prefWidth="120.0" styleClass="pagination-button" text="Update">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                              <padding>
+                                 <Insets bottom="10.0" />
+                              </padding>
+                                 </HBox>
+                           <styleClass>
+                              <String fx:value="form-card" />
+                              <String fx:value="content-card" />
+                           </styleClass>
+                                  </VBox>
+                              </content>
+                          </Tab>
+                      </tabs>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+                  </TabPane>
+              </VBox>
+          </VBox>
+      </VBox>
+</StackPane>

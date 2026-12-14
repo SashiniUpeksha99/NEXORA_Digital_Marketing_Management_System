@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ClientReportsController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="Your campaign report" styleClass="page-title"/>
+        <Label text="Download performance reports for your company." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children><Button text="Back" userData="ClientOverview" onAction="#openPage" styleClass="secondary-button"/><Button text="Export report" userData="Export report" onAction="#notice" styleClass="secondary-button"/></children></FlowPane>
+    </children></HBox><FlowPane hgap="12" vgap="12"><children><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Impressions" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Conversions" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Campaign ROI" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="ROAS" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox></children></FlowPane><VBox spacing="12" styleClass="role-card"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Performance trend" styleClass="role-section-title"/><Label text="No recorded observations yet." styleClass="role-muted"/><LineChart animated="false" createSymbols="false" legendVisible="false" prefHeight="240">
+      <xAxis><CategoryAxis label="Period"/></xAxis><yAxis><NumberAxis label="Value"/></yAxis>
+    </LineChart></children></VBox></children>
+  </VBox></content>
+</ScrollPane>

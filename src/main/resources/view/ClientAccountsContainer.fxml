@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="861.0" prefWidth="1277.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ClientAccountsContainerController">
+   <children>
+      <BorderPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308">
+         <top>
+            <VBox spacing="12" styleClass="page-header">
+               <children>
+                  <HBox alignment="CENTER_LEFT" spacing="12" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox spacing="4" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label styleClass="page-title" text="Clients" />
+                              <Label styleClass="page-subtitle" text="Search, review and maintain clients with a traceable history." />
+                           </children>
+                        </VBox>
+                        <Button fx:id="btnAddClient" onAction="#addClientOnAction" styleClass="primary-button-user" text="+ Add Client" HBox.hgrow="ALWAYS">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <TabPane styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+                     <tabs>
+                        <Tab text="Clients" />
+                        <Tab text="Details" />
+                     </tabs>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </TabPane>
+               </children>
+            </VBox>
+         </top>
+         <center>
+            <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="content-card" BorderPane.alignment="CENTER">
+               <BorderPane.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </BorderPane.margin>
+               <children>
+                  <HBox alignment="CENTER" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" spacing="16.0" styleClass="filter-row" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox maxWidth="1.7976931348623157E308" prefHeight="73.0" prefWidth="440.0" spacing="7.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label" text="Search Clients" />
+                              <TextField fx:id="txtSearch" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" promptText="Search by ID, name or reference" styleClass="search-field-user" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                           </children>
+                        </VBox>
+                        <VBox maxWidth="1.7976931348623157E308" spacing="7.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label" text="Status" />
+                              <ComboBox fx:id="cmbStatus" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Statuses" styleClass="filter-combo">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                           </children>
+                        </VBox>
+                        <VBox maxWidth="1.7976931348623157E308" spacing="7.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label" text="Date / Category" />
+                              <ComboBox fx:id="cmbDateCategory" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Records" styleClass="filter-combo">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                           </children>
+                        </VBox>
+                        <Button fx:id="btnFilters" alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="secondary-button" text="Filters" HBox.hgrow="ALWAYS">
+                           <graphic>
+                              <FontIcon iconLiteral="fas-filter" iconSize="14" />
+                           </graphic>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                           <HBox.margin>
+                              <Insets top="33.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button fx:id="btnExport" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="secondary-button" text="Export" HBox.hgrow="ALWAYS">
+                           <graphic>
+                              <FontIcon iconLiteral="fas-file-export" iconSize="14" />
+                           </graphic>
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                           <HBox.margin>
+                              <Insets top="33.0" />
+                           </HBox.margin>
+                        </Button>
+                     </children>
+                  </HBox>
+                  <TableView fx:id="tblClientAccounts" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                     <columns>
+                        <TableColumn fx:id="colId" maxWidth="1.7976931348623157E308" prefWidth="85.0" text="ID" />
+                        <TableColumn fx:id="colCompany" maxWidth="1.7976931348623157E308" prefWidth="143.0" text="Company" />
+                        <TableColumn fx:id="colContact" maxWidth="1.7976931348623157E308" prefWidth="130.0" text="Contact" />
+                        <TableColumn fx:id="colEmail" maxWidth="1.7976931348623157E308" prefWidth="120.0" text="E-Mail" />
+                        <TableColumn fx:id="colPhone" maxWidth="1.7976931348623157E308" prefWidth="131.0" text="Phone" />
+                        <TableColumn fx:id="colIndustry" maxWidth="1.7976931348623157E308" prefWidth="128.0" text="Industry" />
+                        <TableColumn fx:id="colManager" maxWidth="1.7976931348623157E308" prefWidth="142.0" text="Manager" />
+                        <TableColumn fx:id="colCampaignCount" maxWidth="1.7976931348623157E308" prefWidth="157.0" text="Campaign Count" />
+                        <TableColumn fx:id="colStatus" maxWidth="1.7976931348623157E308" prefWidth="95.0" text="Status" />
+                        <TableColumn fx:id="colActions" maxWidth="1.7976931348623157E308" prefWidth="104.0" text="Actions" />
+                     </columns>
+                     <placeholder>
+                        <Label text="No user accounts found." />
+                     </placeholder>
+                     <columnResizePolicy>
+                        <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                     </columnResizePolicy>
+                  </TableView>
+                  <HBox alignment="CENTER" fillHeight="false" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" styleClass="table-footer" VBox.vgrow="ALWAYS">
+                     <children>
+                        <Label fx:id="lblRecordCount" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="69.0" styleClass="record-count" text="0 records | Page 1 of 1" HBox.hgrow="ALWAYS" />
+                        <Region maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="504.0" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnPrevious" alignment="CENTER" contentDisplay="CENTER" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Previous" HBox.hgrow="ALWAYS">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                           <HBox.margin>
+                              <Insets right="5.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Button fx:id="btnNext" alignment="CENTER" contentDisplay="CENTER" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Next" HBox.hgrow="ALWAYS">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </center>
+      </BorderPane>
+   </children>
+</StackPane>

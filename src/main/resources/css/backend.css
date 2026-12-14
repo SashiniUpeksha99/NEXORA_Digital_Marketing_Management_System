@@ -1,0 +1,98 @@
+.database-workspace { -fx-font-family: "Segoe UI"; -fx-font-size: 15px; -fx-background-color: #f6f8fc; }
+.database-workspace .workspace-header { -fx-background-color: linear-gradient(to right, #ffffff, #edf3fb); -fx-background-radius: 14; -fx-border-color: #dfe7f2; -fx-border-radius: 14; }
+.database-workspace .workspace-eyebrow { -fx-text-fill: #58719a; -fx-font-size: 11px; -fx-font-weight: bold; }
+.database-workspace .workspace-badge { -fx-background-color: #e4f4ee; -fx-background-radius: 50; -fx-padding: 7 13; -fx-text-fill: #14754d; -fx-font-size: 11px; -fx-font-weight: bold; }
+.database-workspace .workspace-toolbar { -fx-padding: 10 14; -fx-background-color: #ffffff; -fx-background-radius: 10; -fx-border-color: #dbe3ee; -fx-border-radius: 10; }
+.database-workspace .workspace-section-title { -fx-text-fill: #172554; -fx-font-size: 15px; -fx-font-weight: bold; }
+.database-workspace .button { -fx-background-color: white; -fx-text-fill: #172554; -fx-border-color: #d4deec; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 8 14; -fx-cursor: hand; }
+.database-workspace .button:hover { -fx-background-color: #e7effb; -fx-border-color: #9db7da; }
+.database-workspace .workspace-actions { -fx-padding: 10; -fx-background-color: #ffffff; -fx-background-radius: 10; -fx-border-color: #dbe3ee; -fx-border-radius: 10; }
+.database-workspace .button.workspace-action { -fx-font-size: 14px; -fx-font-weight: bold; -fx-min-height: 36; -fx-padding: 7 14; }
+.database-workspace .button.workspace-action:hover { -fx-opacity: 0.86; }
+.database-workspace .button.action-add { -fx-background-color: #2563eb; -fx-text-fill: white; -fx-border-color: #2563eb; }
+.database-workspace .button.action-edit { -fx-background-color: #f5f3ff; -fx-text-fill: #6d28d9; -fx-border-color: #ddd6fe; }
+.database-workspace .button.action-delete { -fx-background-color: #fff1f2; -fx-text-fill: #be123c; -fx-border-color: #fecdd3; }
+.database-workspace .button.action-view { -fx-background-color: #eff6ff; -fx-text-fill: #1d4ed8; -fx-border-color: #bfdbfe; }
+.database-workspace .button.action-refresh { -fx-background-color: #f8fafc; -fx-text-fill: #334155; -fx-border-color: #cbd5e1; }
+.database-workspace .button.action-csv { -fx-background-color: #ecfdf5; -fx-text-fill: #047857; -fx-border-color: #a7f3d0; }
+.database-workspace .button.action-pdf { -fx-background-color: #4338ca; -fx-text-fill: white; -fx-border-color: #4338ca; }
+.database-workspace .button.action-review { -fx-background-color: #eff6ff; -fx-text-fill: #1e40af; -fx-border-color: #bfdbfe; }
+.database-workspace .text-field, .database-workspace .combo-box { -fx-background-color: white; -fx-border-color: #d4deec; -fx-border-radius: 6; -fx-background-radius: 6; -fx-padding: 6; }
+.database-workspace .text-field.workspace-search { -fx-background-color: #ffffff; -fx-text-fill: #172554; -fx-prompt-text-fill: #64748b; -fx-border-color: #93b4e9; -fx-border-width: 1.5; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 9 12; }
+.database-workspace .text-field.workspace-search:focused { -fx-border-color: #2563eb; -fx-effect: dropshadow(gaussian, rgba(37,99,235,0.22), 8, 0, 0, 0); }
+.database-workspace .tab-pane .tab-header-area .tab-header-background { -fx-background-color: transparent; }
+.database-workspace .tab-pane .tab { -fx-background-color: #e8eef8; -fx-background-radius: 6 6 0 0; -fx-padding: 8 12; }
+.database-workspace .tab-pane .tab:selected { -fx-background-color: white; }
+.database-workspace .tab-pane .tab { -fx-border-color: transparent; -fx-border-width: 0 0 3 0; }
+.database-workspace .tab-pane .tab:selected { -fx-background-color: #dbeafe; -fx-border-color: #2563eb; }
+.database-workspace .tab-pane .tab:selected .tab-label { -fx-text-fill: #1d4ed8; -fx-font-weight: bold; }
+.database-workspace .table-view { -fx-background-color: white; -fx-border-color: #dbe3ee; -fx-border-radius: 8; -fx-background-radius: 8; -fx-padding: 0; }
+.database-workspace .table-view .column-header,
+.database-workspace .table-view .filler { -fx-background-color: #edf2fa; -fx-pref-height: 44; }
+.database-workspace .table-view .column-header .label { -fx-alignment: CENTER_LEFT; -fx-text-alignment: LEFT; -fx-text-fill: #243b5a; -fx-font-weight: bold; -fx-padding: 0 10; }
+.database-workspace .table-row-cell { -fx-cell-size: 48; -fx-background-color: white; }
+.database-workspace .table-row-cell:odd { -fx-background-color: #f8fafd; }
+.database-workspace .table-row-cell:selected { -fx-background-color: #dbeafe; }
+.database-workspace .table-cell { -fx-text-fill: #172554; -fx-padding: 8 12; -fx-border-color: transparent; }
+.database-workspace .table-cell.active-indicator { -fx-text-fill: #08754a; -fx-font-weight: bold; }
+.database-workspace .table-cell.disabled-indicator { -fx-text-fill: #a33b3b; -fx-font-weight: bold; }
+.database-workspace .workspace-heading { -fx-font-size: 26px; -fx-font-weight: bold; -fx-text-fill: #172554; }
+.database-workspace .workspace-title-client { -fx-text-fill: #1d4ed8; }
+.database-workspace .workspace-title-campaign { -fx-text-fill: #047857; }
+.database-workspace .workspace-title-project { -fx-text-fill: #6d28d9; }
+.database-workspace .workspace-title-content { -fx-text-fill: #9d174d; }
+.database-workspace .workspace-title-design { -fx-text-fill: #0e7490; }
+.database-workspace .workspace-title-finance { -fx-text-fill: #c2410c; }
+.database-workspace .workspace-title-people { -fx-text-fill: #4338ca; }
+.database-workspace .workspace-title-system { -fx-text-fill: #334155; }
+.database-workspace .workspace-database-info { -fx-text-fill: #526581; -fx-font-size: 13px; }
+.database-workspace .workspace-record-count { -fx-text-fill: #526581; -fx-font-size: 13px; }
+.database-workspace .workspace-summary-card { -fx-padding: 16 20; -fx-background-color: #ffffff; -fx-background-radius: 14; -fx-border-radius: 14; -fx-border-width: 4 1 1 1; -fx-effect: dropshadow(gaussian, rgba(25,55,100,0.09), 12, 0, 0, 3); }
+.database-workspace .workspace-metric-name { -fx-font-size: 16px; -fx-font-weight: bold; }
+.database-workspace .workspace-metric-count { -fx-font-size: 39px; -fx-font-weight: bold; }
+.database-workspace .workspace-metric-caption { -fx-text-fill: #64748b; -fx-font-size: 13px; }
+.database-workspace .metric-client { -fx-border-color: #2563eb #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-campaign { -fx-border-color: #059669 #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-project { -fx-border-color: #7c3aed #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-task { -fx-border-color: #b45309 #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-content { -fx-border-color: #be185d #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-design { -fx-border-color: #0e7490 #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-invoice { -fx-border-color: #c2410c #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-notification { -fx-border-color: #475569 #dbe3ee #dbe3ee #dbe3ee; }
+.database-workspace .metric-client .workspace-metric-name { -fx-text-fill: #1d4ed8; }
+.database-workspace .metric-campaign .workspace-metric-name { -fx-text-fill: #047857; }
+.database-workspace .metric-project .workspace-metric-name { -fx-text-fill: #6d28d9; }
+.database-workspace .metric-task .workspace-metric-name { -fx-text-fill: #92400e; }
+.database-workspace .metric-content .workspace-metric-name { -fx-text-fill: #9d174d; }
+.database-workspace .metric-design .workspace-metric-name { -fx-text-fill: #0e7490; }
+.database-workspace .metric-invoice .workspace-metric-name { -fx-text-fill: #9a3412; }
+.database-workspace .metric-notification .workspace-metric-name { -fx-text-fill: #334155; }
+.database-workspace .metric-client .workspace-metric-count { -fx-text-fill: #1d4ed8; }
+.database-workspace .metric-campaign .workspace-metric-count { -fx-text-fill: #047857; }
+.database-workspace .metric-project .workspace-metric-count { -fx-text-fill: #6d28d9; }
+.database-workspace .metric-task .workspace-metric-count { -fx-text-fill: #92400e; }
+.database-workspace .metric-content .workspace-metric-count { -fx-text-fill: #9d174d; }
+.database-workspace .metric-design .workspace-metric-count { -fx-text-fill: #0e7490; }
+.database-workspace .metric-invoice .workspace-metric-count { -fx-text-fill: #9a3412; }
+.database-workspace .metric-notification .workspace-metric-count { -fx-text-fill: #334155; }
+.database-workspace .workspace-empty-state { -fx-background-color: #f6f8fc; -fx-background-radius: 8; -fx-padding: 24; -fx-text-fill: #61738e; }
+.database-workspace .workspace-chart-card { -fx-background-color: white; -fx-background-radius: 12; -fx-border-color: #dfe7f2; -fx-border-radius: 12; }
+.database-workspace .workspace-status-chart { -fx-background-color: #f7f9fd; -fx-background-radius: 10; }
+.database-workspace .workspace-bar-total { -fx-text-fill: #172554; -fx-font-size: 15px; -fx-font-weight: bold; }
+.database-workspace .workspace-bar-name { -fx-text-fill: #243b5a; -fx-font-size: 12px; -fx-font-weight: bold; }
+.database-workspace .workspace-bar-value { -fx-text-fill: #526581; -fx-font-size: 12px; -fx-alignment: CENTER_RIGHT; }
+.database-workspace .workspace-bar-track { -fx-background-color: #e4eaf3; -fx-background-radius: 8; }
+.database-workspace .chart { -fx-background-color: transparent; }
+.database-workspace .workspace-chart-card .chart-plot-background { -fx-background-color: transparent; }
+.database-workspace .workspace-chart-card .chart-horizontal-grid-lines { -fx-stroke: #e2e8f0; }
+.database-workspace .workspace-chart-card .chart-vertical-grid-lines { -fx-stroke: transparent; }
+.database-workspace .workspace-chart-card .axis { -fx-tick-label-fill: #64748b; -fx-font-size: 11px; }
+.database-workspace .workspace-chart-card .axis-tick-mark { -fx-stroke: #cbd5e1; }
+.database-workspace .workspace-revenue-chart .default-color0.chart-series-line { -fx-stroke: #2563eb; -fx-stroke-width: 3; }
+.database-workspace .workspace-revenue-chart .default-color0.chart-line-symbol { -fx-background-color: #2563eb, white; -fx-background-insets: 0, 3; -fx-background-radius: 7; -fx-padding: 7; }
+.database-workspace .workspace-campaign-chart .default-color0.chart-bar { -fx-bar-fill: #2563eb; -fx-background-radius: 5 5 0 0; }
+.dialog-pane .record-field-name { -fx-text-fill: #526581; -fx-font-weight: bold; }
+.dialog-pane .record-field-value { -fx-text-fill: #172554; }
+.database-workspace .tab, .database-workspace .combo-box,
+.database-workspace .table-view .table-row-cell,
+.dialog-pane .button, .dialog-pane .combo-box { -fx-cursor: hand; }

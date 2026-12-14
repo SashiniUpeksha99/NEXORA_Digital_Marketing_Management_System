@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane maxHeight="1.7976931348623157E308" prefHeight="826.0" prefWidth="1102.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddSocialPostFormController">
+    <children>
+      <VBox prefHeight="200.0" prefWidth="100.0">
+         <children>
+                <HBox alignment="CENTER_LEFT" spacing="12">
+                    <children>
+                        <VBox spacing="4" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="page-title" text="Create Social Post" />
+                                <Label styleClass="page-subtitle" text="Aura Ceylon / Aura Festive Launch / Version 3" />
+                            </children>
+                        </VBox>
+                        <Button fx:id="btnSaveDraft" styleClass="primary-button-user" text="Save Draft">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor></Button>
+                    </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+                </HBox>
+                  <HBox maxHeight="1.7976931348623157E308" spacing="20" VBox.vgrow="ALWAYS">
+                      <children>
+                          <VBox maxHeight="1.7976931348623157E308" spacing="16" styleClass="content-card" HBox.hgrow="ALWAYS">
+                              <children>
+                                  <GridPane hgap="20" maxHeight="1.7976931348623157E308" vgap="20.0" VBox.vgrow="ALWAYS">
+                                      <columnConstraints>
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                          <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                      </columnConstraints>
+                                      <children>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Client *" />
+                                                  <ComboBox fx:id="cmbClient" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="400.0" promptText="Aura Ceylon" styleClass="filter-combo" VBox.vgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </ComboBox>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Campaign *" />
+                                                  <ComboBox fx:id="cmbCampaign" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="400.0" promptText="Aura Festive Launch" styleClass="filter-combo" VBox.vgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </ComboBox>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Platform / account *" />
+                                                  <ComboBox fx:id="cmbPlatform" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="400.0" promptText="Instagram / @auraceylon" styleClass="filter-combo" VBox.vgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </ComboBox>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Assigned employee" />
+                                                  <ComboBox fx:id="cmbAssignedEmployee" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="400.0" promptText="Nethmi Jayawardena" styleClass="filter-combo" VBox.vgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </ComboBox>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="2">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Caption *" />
+                                                  <TextArea fx:id="txaCaption" maxWidth="1.7976931348623157E308" prefRowCount="3" promptText="Make room for a little everyday beauty. Discover our locally craftedcollection and find the detail that feels like home." wrapText="true">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextArea>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="3">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Media" />
+                                                  <Button fx:id="btnBrowseMedia" styleClass="secondary-button" text="Browse Image Or Video">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </Button>
+                                                  <Label fx:id="lblMediaName" styleClass="page-subtitle" text="No file selected" />
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Hashtags" />
+                                                  <TextField fx:id="txtHashtags" maxHeight="-Infinity" prefHeight="45.0" promptText="#AuraCeylon #MadeForHome" styleClass="search-field-user">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextField>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                                              <children>
+                                                  <Label styleClass="field-label" text="CTA / Target URL" />
+                                                  <TextField fx:id="txtTargetUrl" maxHeight="-Infinity" prefHeight="45.0" promptText="Shop / auraceylon.example" styleClass="search-field-user">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextField>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Schedule date / time" />
+                                                  <TextField fx:id="txtScheduleTime" maxHeight="-Infinity" prefHeight="45.0" promptText="30 Sep 2026 - 18:30 " styleClass="search-field-user">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextField>
+                                              </children>
+                                          </VBox>
+                                          <VBox spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                                              <children>
+                                                  <Label styleClass="field-label" text="Approval status" />
+                                                  <TextField fx:id="txtApprovalStatus" editable="false" maxHeight="-Infinity" prefHeight="45.0" promptText="Pending internal review" styleClass="search-field-user">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextField>
+                                              </children>
+                                          </VBox>
+                                      </children>
+                           <rowConstraints>
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                              <RowConstraints />
+                           </rowConstraints>
+                                  </GridPane>
+
+                                  <HBox spacing="12">
+                                      <children>
+                                          <Button fx:id="btnCancel" maxWidth="-Infinity" onAction="#cancelOnAction" prefWidth="120.0" styleClass="pagination-button" text="Cancel">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                                          <Button fx:id="btnSchedule" maxWidth="-Infinity" prefWidth="120.0" styleClass="secondary-button" text="Schedule">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                                          <Button fx:id="btnPublishNow" maxWidth="-Infinity" prefWidth="150.0" styleClass="secondary-button" text="Publish Now">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                                    <Button fx:id="btnSubmitReview" styleClass="secondary-button" text="Submit Review">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                                          <Label alignment="CENTER" contentDisplay="CENTER" maxHeight="1.7976931348623157E308" styleClass="page-subtitle" text="Asia/Colombo" HBox.hgrow="ALWAYS" />
+                                      </children>
+                           <padding>
+                              <Insets bottom="15.0" />
+                           </padding>
+                                  </HBox>
+                              </children>
+                          </VBox>
+
+                          <VBox alignment="CENTER" maxHeight="1.7976931348623157E308" prefWidth="360" spacing="12" styleClass="content-card" HBox.hgrow="ALWAYS">
+                              <children>
+                                  <Label styleClass="field-label" text="Preview" />
+                                  <HBox spacing="10">
+                                      <children>
+                                          <ImageView fx:id="imgProfile" fitHeight="32" fitWidth="32" preserveRatio="true" />
+                                          <VBox spacing="2">
+                                              <children>
+                                                  <Label fx:id="lblPreviewAccount" styleClass="field-label" text="Aura Ceylon" />
+                                                  <Label styleClass="page-subtitle" text="Sponsored" />
+                                              </children>
+                                          </VBox>
+                                      </children>
+                                  </HBox>
+                                  <ImageView fx:id="imgPreview" fitHeight="443.0" fitWidth="365.0" preserveRatio="false" smooth="true" VBox.vgrow="ALWAYS">
+                           <image>
+                              <Image url="@../images/socialmediapost.jpg" />
+                           </image></ImageView>
+                                  <Label styleClass="page-subtitle" text="Like   Comment   Share" />
+                                  <Label fx:id="lblPreviewCaption" wrapText="true" />
+                                  <Label fx:id="lblPreviewHashtags" wrapText="true" />
+                                  <Label fx:id="lblPreviewStatus" styleClass="field-label" text="Draft preview" />
+                              </children>
+                          </VBox>
+                      </children>
+               <padding>
+                  <Insets top="10.0" />
+               </padding>
+                  </HBox>
+         </children>
+      </VBox>
+    </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</StackPane>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <jasperReport name="Nexora_employee_workload" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="770" leftMargin="36" rightMargin="36" topMargin="28" bottomMargin="28" whenNoDataType="AllSectionsNoDetail">
+  <parameter name="logo" class="java.net.URL"/>
+  <field name="name" class="java.lang.String"/>
+  <field name="assigned" class="java.lang.String"/>
+  <field name="completed" class="java.lang.String"/>
+  <field name="remaining" class="java.lang.String"/>
+  <title height="94">
+    <element kind="rectangle" x="0" y="0" width="770" height="38" mode="Opaque" backcolor="#172554"/>
+    <element kind="image" x="12" y="2" width="125" height="34" scaleImage="RetainShape"><expression><![CDATA[$P{logo}]]></expression></element>
+    <element kind="staticText" x="0" y="48" width="770" height="30" forecolor="#172554" bold="true" fontSize="18"><text><![CDATA[Employee Workload]]></text></element>
+    <element kind="staticText" x="0" y="78" width="770" height="15" forecolor="#5B677A" fontSize="9"><text><![CDATA[Business report generated from application records]]></text></element>
+  </title>
+  <columnHeader height="27"><element kind="rectangle" x="0" y="0" width="770" height="27" mode="Opaque" backcolor="#EDF2F7"/>
+      <element kind="staticText" x="0" y="3" width="192" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[name]]></text></element>
+      <element kind="staticText" x="192" y="3" width="192" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[assigned]]></text></element>
+      <element kind="staticText" x="384" y="3" width="192" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[completed]]></text></element>
+      <element kind="staticText" x="576" y="3" width="192" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[remaining]]></text></element>
+  </columnHeader>
+  <detail><band height="40"><element kind="line" x="0" y="39" width="770" height="1" forecolor="#CED7E2"/>
+      <element kind="textField" x="0" y="4" width="192" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{name}]]></expression></element>
+      <element kind="textField" x="192" y="4" width="192" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{assigned}]]></expression></element>
+      <element kind="textField" x="384" y="4" width="192" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{completed}]]></expression></element>
+      <element kind="textField" x="576" y="4" width="192" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{remaining}]]></expression></element>
+  </band></detail>
+  <pageFooter height="20"><element kind="staticText" x="0" y="3" width="500" height="16" forecolor="#5B677A" fontSize="8"><text><![CDATA[NEXORA | Business report]]></text></element><element kind="textField" x="670" y="3" width="100" height="16" fontSize="8"><expression><![CDATA["Page " + $V{PAGE_NUMBER}]]></expression></element></pageFooter>
+</jasperReport>

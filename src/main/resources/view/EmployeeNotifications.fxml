@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeNotificationsController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="My notifications" styleClass="page-title"/>
+        <Label text="Updates on tasks, revisions, leave and payslips." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children><Button text="Mark all as read" userData="Mark all as read" onAction="#notice" styleClass="secondary-button"/></children></FlowPane>
+    </children></HBox><VBox spacing="12" styleClass="role-card"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Updates" styleClass="role-section-title"/><Label text="No notifications available." styleClass="role-muted"/></children></VBox></children>
+  </VBox></content>
+</ScrollPane>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minWidth="640" prefWidth="640" spacing="16" styleClass="dialog-card" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ExportPrintController">
+    <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="-Infinity" spacing="12" VBox.vgrow="ALWAYS">
+        <FontIcon iconLiteral="fas-file-export" iconSize="22" styleClass="dialog-icon" />
+        <Label styleClass="page-title" text="Export" wrapText="true" />
+    </HBox>
+    <Label styleClass="dialog-text" text="Choose a format and scope before exporting." wrapText="true" />
+    <GridPane hgap="24" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" vgap="14" VBox.vgrow="ALWAYS">
+        <columnConstraints>
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+            <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+        </columnConstraints>
+        <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0" GridPane.vgrow="ALWAYS">
+            <Label styleClass="field-label-add-user" text="Format" />
+            <ComboBox fx:id="cmbFormat" maxWidth="1.7976931348623157E308" promptText="PDF" styleClass="filter-combo-add-user">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String fx:value="PDF" />
+                        <String fx:value="Excel" />
+                        <String fx:value="Print" />
+                    </FXCollections>
+                </items>
+            <cursor>
+               <Cursor fx:constant="HAND" />
+            </cursor>
+            </ComboBox>
+        </VBox>
+        <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0" GridPane.vgrow="ALWAYS">
+            <Label styleClass="field-label-add-user" text="Data Scope" />
+            <ComboBox fx:id="cmbDataScope" maxWidth="1.7976931348623157E308" promptText="Current Filters" styleClass="filter-combo-add-user">
+                <items>
+                    <FXCollections fx:factory="observableArrayList">
+                        <String fx:value="Current filters" />
+                        <String fx:value="Authorized records" />
+                    </FXCollections>
+                </items>
+            <cursor>
+               <Cursor fx:constant="HAND" />
+            </cursor>
+            </ComboBox>
+        </VBox>
+      <rowConstraints>
+         <RowConstraints />
+      </rowConstraints>
+      <VBox.margin>
+         <Insets top="10.0" />
+      </VBox.margin>
+    </GridPane>
+    <HBox alignment="CENTER_RIGHT" maxWidth="1.7976931348623157E308" spacing="10" VBox.vgrow="ALWAYS">
+        <Region HBox.hgrow="ALWAYS" />
+        <Button fx:id="btnCancel" onAction="#cancelOnAction" prefWidth="97.0" styleClass="secondary-button" text="Cancel">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+        <Button fx:id="btnGenerate" onAction="#generateOnAction" styleClass="primary-button-user" text="Generate">
+         <cursor>
+            <Cursor fx:constant="HAND" />
+         </cursor></Button>
+      <VBox.margin>
+         <Insets top="10.0" />
+      </VBox.margin>
+    </HBox>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>

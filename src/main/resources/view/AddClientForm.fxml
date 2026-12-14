@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="960.0" prefWidth="1090.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddClientFormController">
+   <children>
+      <BorderPane fx:id="userAccountsContainer" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="960.0" styleClass="user-accounts-root">
+         <top>
+            <VBox maxHeight="1.7976931348623157E308" spacing="12" styleClass="page-header">
+               <children>
+                  <HBox alignment="CENTER_LEFT" maxHeight="1.7976931348623157E308" spacing="12" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox maxHeight="1.7976931348623157E308" spacing="4" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label styleClass="page-title" text="Add Client" />
+                              <Label styleClass="page-subtitle" text="Create A New Record.  Fields Marked * Are Required" />
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <TabPane maxHeight="1.7976931348623157E308" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE">
+                     <tabs>
+                        <Tab text="General" />
+                     </tabs>
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </TabPane>
+               </children>
+            </VBox>
+         </top>
+         <center>
+            <VBox alignment="TOP_CENTER" maxWidth="1.7976931348623157E308" prefHeight="862.0" prefWidth="1048.0" styleClass="content-card" BorderPane.alignment="TOP_LEFT">
+               <BorderPane.margin>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="10.0" />
+               </BorderPane.margin>
+               <children>
+                  <HBox alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="456.0" prefWidth="1048.0" spacing="16.0" styleClass="filter-row" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox maxHeight="1.7976931348623157E308" prefHeight="200.0" prefWidth="450.0" spacing="7.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Company Name *">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="516.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Email *">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch2" layoutX="10.0" layoutY="44.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="90.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Address">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch21" layoutX="10.0" layoutY="155.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="170.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Industry">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <ComboBox layoutX="10.0" layoutY="458.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="filter-combo-add-user" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                              <Label layoutX="10.0" layoutY="250.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Marketing Goals">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch211" layoutX="10.0" layoutY="256.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="323.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Preferred Platforms">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <VBox maxHeight="1.7976931348623157E308" prefWidth="100.0">
+                                 <children>
+                                    <FlowPane maxHeight="1.7976931348623157E308" prefWidth="200.0">
+                                       <children>
+                                          <CheckBox mnemonicParsing="false" prefHeight="27.0" prefWidth="275.0" text="Facebook">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                             <FlowPane.margin>
+                                                <Insets bottom="5.0" />
+                                             </FlowPane.margin>
+                                          </CheckBox>
+                                          <CheckBox layoutX="10.0" layoutY="10.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="275.0" text="Instargram">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                             <FlowPane.margin>
+                                                <Insets bottom="5.0" />
+                                             </FlowPane.margin>
+                                          </CheckBox>
+                                          <CheckBox layoutX="10.0" layoutY="37.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="275.0" text="Tik Tok">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                             <FlowPane.margin>
+                                                <Insets bottom="5.0" />
+                                             </FlowPane.margin>
+                                          </CheckBox>
+                                          <CheckBox layoutX="10.0" layoutY="64.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="275.0" text="Linkedin">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                             <FlowPane.margin>
+                                                <Insets bottom="5.0" />
+                                             </FlowPane.margin>
+                                          </CheckBox>
+                                          <CheckBox layoutX="10.0" layoutY="91.0" mnemonicParsing="false" prefHeight="27.0" prefWidth="275.0" text="You Tube">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                             <FlowPane.margin>
+                                                <Insets bottom="5.0" />
+                                             </FlowPane.margin>
+                                          </CheckBox>
+                                       </children>
+                                    </FlowPane>
+                                 </children>
+                              </VBox>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Notes">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch11111" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                           </children>
+                           <HBox.margin>
+                              <Insets left="10.0" right="20.0" />
+                           </HBox.margin>
+                        </VBox>
+                        <VBox maxHeight="1.7976931348623157E308" prefHeight="200.0" prefWidth="496.0" spacing="7.0" HBox.hgrow="ALWAYS">
+                           <children>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Contact Person *" VBox.vgrow="ALWAYS">
+                                 <VBox.margin>
+                                    <Insets />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch1" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="10.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Phone *">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch11" layoutX="10.0" layoutY="54.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="121.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Website ">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch111" layoutX="10.0" layoutY="155.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="90.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Business Type">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <ComboBox layoutX="10.0" layoutY="238.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="filter-combo-add-user" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                              <Label layoutX="10.0" layoutY="222.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Monthly Marketing Budget">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <TextField fx:id="txtSearch1111" layoutX="10.0" layoutY="256.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="user-add-field" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </TextField>
+                              <Label layoutX="10.0" layoutY="170.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Account Manager *">
+                                 <VBox.margin>
+                                    <Insets top="10.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <ComboBox maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="filter-combo-add-user" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                              <Label layoutX="10.0" layoutY="525.0" maxWidth="1.7976931348623157E308" styleClass="field-label-add-user" text="Status *">
+                                 <VBox.margin>
+                                    <Insets top="25.0" />
+                                 </VBox.margin>
+                              </Label>
+                              <ComboBox layoutX="10.0" layoutY="559.0" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="50.0" prefWidth="420.0" styleClass="filter-combo-add-user" VBox.vgrow="ALWAYS">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </ComboBox>
+                           </children>
+                           <HBox.margin>
+                              <Insets right="10.0" />
+                           </HBox.margin>
+                        </VBox>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+                  <HBox alignment="CENTER" fillHeight="false" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" styleClass="table-footer" VBox.vgrow="ALWAYS">
+                     <children>
+                        <Button fx:id="btnCancel" alignment="CENTER" contentDisplay="CENTER" onAction="#addNewClientCancelOnAction" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Cancel" HBox.hgrow="ALWAYS">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                           <HBox.margin>
+                              <Insets right="5.0" />
+                           </HBox.margin>
+                        </Button>
+                        <Region layoutX="571.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="24.0" />
+                        <Label fx:id="lblRecordCount" prefHeight="39.0" prefWidth="312.0" styleClass="record-count" text="Changes Are Validated Before Saving." HBox.hgrow="ALWAYS" />
+                        <Region maxHeight="1.7976931348623157E308" prefHeight="39.0" prefWidth="205.0" HBox.hgrow="ALWAYS" />
+                        <Button fx:id="btnSave" alignment="CENTER" contentDisplay="CENTER" onAction="#saveNewClientOnAction" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Save" HBox.hgrow="ALWAYS">
+                           <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                        </Button>
+                     </children>
+                     <VBox.margin>
+                        <Insets />
+                     </VBox.margin>
+                  </HBox>
+               </children>
+            </VBox>
+         </center>
+         <StackPane.margin>
+            <Insets top="10.0" />
+         </StackPane.margin>
+      </BorderPane>
+   </children>
+</StackPane>

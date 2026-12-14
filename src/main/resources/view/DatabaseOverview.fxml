@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.TilePane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox fx:id="root" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.DatabaseOverviewController">
+    <children>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER" style="-fx-background-color: transparent; -fx-background: transparent;">
+            <content>
+                <VBox spacing="20" styleClass="database-workspace">
+                    <padding><Insets top="24" right="24" bottom="24" left="24" /></padding>
+                    <children>
+                        <HBox alignment="CENTER_LEFT" spacing="16" styleClass="workspace-header">
+                            <padding><Insets top="24" right="24" bottom="24" left="24" /></padding>
+                            <children>
+                                <VBox spacing="5">
+                                    <children>
+                                        <Label text="NEXORA / TODAY'S OVERVIEW" styleClass="workspace-eyebrow" />
+                                        <Label fx:id="heading" styleClass="workspace-heading" />
+                                        <Label fx:id="roleLine" styleClass="workspace-database-info" />
+                                    </children>
+                                </VBox>
+                                <Region HBox.hgrow="ALWAYS" />
+                                <Button onAction="#changePasswordOnAction" text="Change password" />
+                            </children>
+                        </HBox>
+                        <Label text="Workspace at a glance" styleClass="workspace-section-title" />
+                        <TilePane fx:id="cards" hgap="16" vgap="16" prefColumns="4" prefTileWidth="300" prefTileHeight="142" />
+                        <TilePane fx:id="trendCharts" hgap="16" vgap="16" prefColumns="2" prefTileWidth="500" />
+                        <VBox spacing="10" styleClass="workspace-chart-card">
+                            <padding><Insets top="20" right="20" bottom="20" left="20" /></padding>
+                            <children>
+                                <Label text="Campaign status" styleClass="workspace-section-title" />
+                                <Label text="Calculated from the campaigns you can access" styleClass="workspace-database-info" />
+                                <Label fx:id="emptyCampaignLabel" text="No campaigns yet. Create a campaign to see its status breakdown here." styleClass="workspace-empty-state" wrapText="true" />
+                                <VBox fx:id="statusChart" spacing="18" styleClass="workspace-status-chart">
+                                    <padding><Insets top="18" right="18" bottom="18" left="18" /></padding>
+                                    <children><Label fx:id="chartTotal" styleClass="workspace-bar-total" /></children>
+                                </VBox>
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </children>
+</VBox>

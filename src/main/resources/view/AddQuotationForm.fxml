@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="500.0" minWidth="800.0" prefHeight="834.0" prefWidth="996.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddQuotationFormController">
+    <children>
+        <VBox fillWidth="true" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="16" styleClass="page-header">
+            <children>
+
+                <!-- Header -->
+                <HBox alignment="CENTER_LEFT" maxWidth="1.7976931348623157E308" spacing="12">
+                    <children>
+                        <VBox spacing="4" HBox.hgrow="ALWAYS">
+                            <children>
+                                <Label styleClass="page-title" text="Prepare Quotation" />
+                                <Label styleClass="page-subtitle" text="Select an approved service request. Agency fees are itemized here; client advertising allocation is tracked separately." wrapText="true" />
+                            </children>
+                        </VBox>
+                        <Button fx:id="btnSaveDraft" mnemonicParsing="false" onAction="#saveDraftOnAction" prefHeight="36.0" prefWidth="160.0" styleClass="primary-button-user" text="Save Draft">
+                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                        </Button>
+                    </children>
+                </HBox>
+
+                <!-- Main card -->
+                <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="16" styleClass="content-card" VBox.vgrow="ALWAYS">
+                    <children>
+
+                        <!-- Row 1: request-driven (auto filled) -->
+                        <GridPane hgap="20" maxWidth="1.7976931348623157E308" vgap="12">
+                            <columnConstraints>
+                                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                                <ColumnConstraints hgrow="ALWAYS" percentWidth="25.0" />
+                            </columnConstraints>
+                            <rowConstraints>
+                                <RowConstraints vgrow="NEVER" />
+                                <RowConstraints vgrow="NEVER" />
+                            </rowConstraints>
+                            <children>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Service Request (approved) *" />
+                                        <ComboBox fx:id="cmbServiceRequest" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="REQ-047" styleClass="filter-combo-add-user">
+                                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                                        </ComboBox>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Client" />
+                                        <TextField fx:id="txtClient" editable="false" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Auto filled from request" styleClass="user-add-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></TextField>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="2" GridPane.rowIndex="0">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Service / Package" />
+                                        <TextField fx:id="txtPackage" editable="false" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Auto filled from request" styleClass="user-add-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></TextField>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="3" GridPane.rowIndex="0">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Campaign" />
+                                        <TextField fx:id="txtCampaign" editable="false" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Auto filled from request" styleClass="user-add-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></TextField>
+                                    </children>
+                                </VBox>
+
+                                <!-- Row 2: quotation-specific -->
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Issue Date *" />
+                                        <DatePicker fx:id="dpIssueDate" maxWidth="1.7976931348623157E308" prefHeight="38.0" styleClass="date-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></DatePicker>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Valid Until *" />
+                                        <DatePicker fx:id="dpValidUntil" maxWidth="1.7976931348623157E308" prefHeight="38.0" styleClass="date-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></DatePicker>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Discount (LKR)" />
+                                        <TextField fx:id="txtDiscount" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="0.00" styleClass="user-add-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></TextField>
+                                    </children>
+                                </VBox>
+                                <VBox maxWidth="1.7976931348623157E308" spacing="6" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                                    <children>
+                                        <Label styleClass="field-label-add-user" text="Tax Rate (%)" />
+                                        <TextField fx:id="txtTaxRate" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="0" styleClass="user-add-field">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor></TextField>
+                                    </children>
+                                </VBox>
+                            </children>
+                        </GridPane>
+
+                        <!-- Line items -->
+                        <Label style="-fx-font-weight: bold; -fx-font-size: 15;" styleClass="field-label-add-user" text="Line Items" />
+
+                        <TableView fx:id="tblLineItems" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="120.0" prefHeight="150.0" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn fx:id="colDescription" prefWidth="400.0" text="Description" />
+                                <TableColumn fx:id="colQty" prefWidth="80.0" text="Qty" />
+                                <TableColumn fx:id="colUnitPrice" prefWidth="140.0" text="Unit Price (LKR)" />
+                                <TableColumn fx:id="colAmount" prefWidth="204.0" text="Amount (LKR)" />
+                                <TableColumn fx:id="colAction" prefWidth="90.0" text="Action" />
+                            </columns>
+                            <columnResizePolicy>
+                                <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                            </columnResizePolicy>
+                        </TableView>
+
+                        <!-- Bottom -->
+                        <HBox maxWidth="1.7976931348623157E308" spacing="40" VBox.vgrow="ALWAYS">
+                            <children>
+
+                                <!-- Left -->
+                                <VBox maxWidth="1.7976931348623157E308" spacing="14" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <Button fx:id="btnAddLineItem" mnemonicParsing="false" onAction="#addLineItemOnAction" prefHeight="36.0" styleClass="secondary-button" text="+ Add line item">
+                                            <cursor><Cursor fx:constant="HAND" /></cursor>
+                                        </Button>
+                                        <VBox maxWidth="1.7976931348623157E308" spacing="6">
+                                            <children>
+                                                <Label styleClass="field-label-add-user" text="Payment Terms" />
+                                                <ComboBox fx:id="cmbPaymentTerms" maxWidth="-Infinity" prefHeight="38.0" prefWidth="500.0" promptText="50% advance; balance in 30 days" styleClass="filter-combo-add-user">
+                                                    <items>
+                                                        <FXCollections fx:factory="observableArrayList">
+                                                            <String fx:value="50% advance; balance in 30 days" />
+                                                            <String fx:value="100% advance" />
+                                                            <String fx:value="Net 14 days" />
+                                                            <String fx:value="Net 30 days" />
+                                                        </FXCollections>
+                                                    </items>
+                                                    <cursor><Cursor fx:constant="HAND" /></cursor>
+                                                </ComboBox>
+                                            </children>
+                                        </VBox>
+                                        <VBox maxWidth="1.7976931348623157E308" spacing="6">
+                                            <children>
+                                                <Label styleClass="field-label-add-user" text="Advertising allocation (LKR) - separate from fee invoice" />
+                                                <TextField fx:id="txtAdvertisingAllocation" maxWidth="-Infinity" prefHeight="38.0" prefWidth="500.0" promptText="60,000.00" styleClass="user-add-field">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor></TextField>
+                                            </children>
+                                        </VBox>
+                                        <VBox maxWidth="1.7976931348623157E308" spacing="6">
+                                            <children>
+                                                <Label styleClass="field-label-add-user" text="Notes" />
+                                                <TextField fx:id="txtNotes" maxWidth="-Infinity" prefHeight="38.0" prefWidth="500.0" promptText="Ad spend LKR 60,000 is outside this fee invoice." styleClass="user-add-field">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor></TextField>
+                                            </children>
+                                        </VBox>
+                                    </children>
+                                </VBox>
+
+                                <!-- Right -->
+                                <VBox maxWidth="1.7976931348623157E308" spacing="16" HBox.hgrow="ALWAYS">
+                                    <children>
+                                        <VBox spacing="4">
+                                            <children>
+                                                <Label fx:id="lblSubtotal" style="-fx-font-size: 16; -fx-font-weight: bold;" text="Subtotal LKR 0.00" />
+                                                <Label fx:id="lblDiscount" style="-fx-font-size: 16; -fx-font-weight: bold;" text="Discount 0.00" />
+                                                <Label fx:id="lblTax" style="-fx-font-size: 16; -fx-font-weight: bold;" text="Tax (0%) 0.00" />
+                                                <Label fx:id="lblTotal" style="-fx-font-size: 16; -fx-font-weight: bold;" text="Total LKR 0.00" />
+                                            </children>
+                                        </VBox>
+                                        <Region VBox.vgrow="ALWAYS" />
+                                    </children>
+                                </VBox>
+                            </children>
+                     <padding>
+                        <Insets bottom="20.0" />
+                     </padding>
+                        </HBox>
+                            <HBox alignment="CENTER_RIGHT" spacing="12">
+                                <children>
+                                    <Button fx:id="btnCancel" mnemonicParsing="false" onAction="#cancelOnAction" prefHeight="36.0" prefWidth="120.0" styleClass="pagination-button" text="Cancel">
+                                        <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                                    </Button>
+                        <Region prefWidth="200.0" HBox.hgrow="ALWAYS" />
+                                    <Button fx:id="btnSubmit" maxWidth="-Infinity" mnemonicParsing="false" onAction="#submitOnAction" prefHeight="39.0" styleClass="primary-button-user" text="Send To Client For Review" HBox.hgrow="ALWAYS">
+                                        <cursor>
+                              <Cursor fx:constant="HAND" />
+                           </cursor>
+                                    </Button>
+                                </children>
+                     <VBox.margin>
+                        <Insets bottom="20.0" />
+                     </VBox.margin>
+                            </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </VBox>
+    </children>
+   <padding>
+      <Insets bottom="20.0" />
+   </padding>
+</StackPane>

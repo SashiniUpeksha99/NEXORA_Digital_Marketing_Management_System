@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Point3D?>
+<?import javafx.geometry.Rectangle2D?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane alignment="CENTER_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="-Infinity" minWidth="-Infinity" prefHeight="975.0" prefWidth="1485.0" styleClass="dashboard-root" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeDashBoardContainerController">
+   <children>
+      <HBox alignment="CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="951.0" prefWidth="1419.0">
+         <children>
+            <VBox alignment="CENTER_LEFT" prefHeight="951.0" prefWidth="398.0" style="-fx-background-color: #172554;">
+               <children>
+                  <ImageView fitHeight="90.0" fitWidth="363.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" VBox.vgrow="NEVER">
+                     <image>
+                        <Image url="@../images/NexoreDashboardLogo.png" />
+                     </image>
+                     <viewport>
+                        <Rectangle2D />
+                     </viewport>
+                     <VBox.margin>
+                        <Insets top="10.0" />
+                     </VBox.margin>
+                  </ImageView>
+                  <Label alignment="CENTER" prefHeight="27.0" prefWidth="182.0" styleClass="agency-workspace-label" text="AGENCY WORKSPACE" textFill="WHITE" VBox.vgrow="NEVER">
+                     <VBox.margin>
+                        <Insets bottom="20.0" left="70.0" top="-20.0" />
+                     </VBox.margin>
+                     <font>
+                        <Font name="System Bold" size="15.0" />
+                     </font>
+                  </Label>
+                  <Region prefHeight="6.0" prefWidth="375.0" />
+                  <StackPane alignment="TOP_LEFT" prefHeight="839.0" prefWidth="379.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <VBox alignment="CENTER_LEFT" maxWidth="513.0" prefHeight="839.0" prefWidth="513.0" styleClass="sidebar-nav">
+                           <children>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="DashBoard">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-tachometer-alt" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="My Tasks">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-clipboard-list" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Content">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-file-alt" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Graphic Design">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-palette" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Social Media">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-share-alt" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Calendar">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-calendar-alt" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Attendance">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-user-check" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Leave Requests">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-calendar-times" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="My Payslips">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-file-invoice-dollar" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Reports">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-chart-bar" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="AI Assistant">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="fas-robot" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="Notifications">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="far-bell" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                              <Button layoutX="10.0" layoutY="611.0" mnemonicParsing="false" prefHeight="39.0" prefWidth="513.0" styleClass="sidebar-nav" text="My Profile">
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                                 <graphic>
+                                    <FontIcon iconLiteral="far-user" iconSize="16" />
+                                 </graphic>
+                              </Button>
+                           </children>
+                        </VBox>
+                     </children>
+                  </StackPane>
+                  <Separator prefWidth="200.0" />
+                  <Button mnemonicParsing="false" prefHeight="50.0" prefWidth="513.0" styleClass="logout-button" text="Log Out" VBox.vgrow="ALWAYS">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                     <graphic>
+                        <FontIcon iconLiteral="fas-sign-out-alt" iconSize="16" />
+                     </graphic>
+                  </Button>
+               </children>
+            </VBox>
+            <VBox prefHeight="951.0" prefWidth="1088.0" styleClass="dashboard-main" HBox.hgrow="ALWAYS">
+               <children>
+                  <StackPane maxWidth="1.7976931348623157E308" prefHeight="0.0" prefWidth="1088.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <HBox alignment="CENTER_LEFT" prefHeight="44.0" prefWidth="1088.0" styleClass="top-bar" StackPane.alignment="CENTER_RIGHT">
+                           <children>
+                              <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="37.0" prefWidth="227.0" styleClass="top-bar-title" text="Employee Workspace" />
+                              <Region prefHeight="54.0" prefWidth="91.0" />
+                              <HBox fx:id="searchContainer" alignment="CENTER_LEFT" fillHeight="false" prefHeight="54.0" prefWidth="348.0" styleClass="search-container" HBox.hgrow="ALWAYS">
+                                 <children>
+                                    <FontIcon iconLiteral="fas-search" iconSize="16" styleClass="search-icon" wrappingWidth="26.0">
+                                       <HBox.margin>
+                                          <Insets />
+                                       </HBox.margin>
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </FontIcon>
+                                    <TextField fx:id="txtGlobalSearch" prefHeight="39.0" prefWidth="311.0" promptText="Search Clients, Campaigns, Tasks.." styleClass="search-field" HBox.hgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </TextField>
+                                 </children>
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </HBox>
+                              <Label fx:id="lblDate" alignment="CENTER" prefHeight="28.0" prefWidth="160.0" styleClass="date-label" text="27 SEP 2026" textAlignment="CENTER">
+                                 <font>
+                                    <Font name="System Bold" size="19.0" />
+                                 </font>
+                              </Label>
+                              <Button mnemonicParsing="false" prefHeight="39.0" prefWidth="23.0" styleClass="notification-button">
+                                 <graphic>
+                                    <FontIcon iconLiteral="far-bell" iconSize="16" wrappingWidth="16.0" />
+                                 </graphic>
+                                 <cursor>
+                                    <Cursor fx:constant="HAND" />
+                                 </cursor>
+                              </Button>
+                              <HBox alignment="CENTER_LEFT" prefHeight="54.0" prefWidth="236.0" styleClass="profile-container">
+                                 <children>
+                                    <StackPane prefHeight="39.0" prefWidth="40.0" styleClass="profile-avatar">
+                                       <children>
+                                          <ImageView fitHeight="36.0" fitWidth="36.0" preserveRatio="true"><image><Image url="@../images/profile.png" /></image></ImageView>
+                                       </children>
+                                    </StackPane>
+                                    <VBox alignment="CENTER_LEFT" prefHeight="54.0" prefWidth="162.0">
+                                       <children>
+                                          <Label styleClass="profile-name" text="Employee Name" />
+                                          <Label styleClass="profile-role" text="Employee " />
+                                       </children>
+                                    </VBox>
+                                    <FontIcon iconLiteral="fas-chevron-down" iconSize="16" HBox.hgrow="ALWAYS">
+                                       <cursor>
+                                          <Cursor fx:constant="HAND" />
+                                       </cursor>
+                                    </FontIcon>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </HBox>
+                     </children>
+                  </StackPane>
+                  <StackPane alignment="CENTER_RIGHT" maxWidth="1.7976931348623157E308" prefHeight="960.0" prefWidth="1088.0" VBox.vgrow="ALWAYS">
+                     <children>
+                        <Separator maxWidth="1.7976931348623157E308" StackPane.alignment="TOP_CENTER" />
+                     </children>
+                     <rotationAxis>
+                        <Point3D />
+                     </rotationAxis>
+                  </StackPane>
+                  <StackPane prefHeight="0.0" prefWidth="1088.0">
+                     <children>
+                        <Separator prefWidth="200.0" StackPane.alignment="TOP_CENTER" />
+                        <HBox alignment="CENTER" prefHeight="6.0" prefWidth="1088.0" styleClass="footer" StackPane.alignment="CENTER">
+                           <children>
+                              <Label alignment="CENTER" prefHeight="27.0" prefWidth="330.0" styleClass="footer-text" text="© 2026 Nexora. All Rights Reserved." HBox.hgrow="ALWAYS" />
+                           </children>
+                        </HBox>
+                     </children>
+                  </StackPane>
+               </children>
+            </VBox>
+         </children>
+      </HBox>
+   </children>
+</StackPane>

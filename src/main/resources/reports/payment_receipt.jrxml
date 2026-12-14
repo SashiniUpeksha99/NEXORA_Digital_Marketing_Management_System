@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport name="Nexora_receipt" language="java" pageWidth="595" pageHeight="842" columnWidth="519" leftMargin="38" rightMargin="38" topMargin="28" bottomMargin="28" whenNoDataType="AllSectionsNoDetail">
+  <parameter name="logo" class="java.net.URL"/>
+  <parameter name="heading" class="java.lang.String"/>
+  <parameter name="receipt_no" class="java.lang.String"/>
+  <parameter name="date" class="java.lang.String"/>
+  <parameter name="method" class="java.lang.String"/>
+  <parameter name="reference" class="java.lang.String"/>
+  <parameter name="amount" class="java.lang.String"/>
+  <parameter name="party_label" class="java.lang.String"/>
+  <parameter name="party" class="java.lang.String"/>
+  <parameter name="related_label" class="java.lang.String"/>
+  <parameter name="related" class="java.lang.String"/>
+  <parameter name="total_label" class="java.lang.String"/>
+  <parameter name="total" class="java.lang.String"/>
+  <parameter name="balance_label" class="java.lang.String"/>
+  <parameter name="balance" class="java.lang.String"/>
+  <title height="410">
+    <element kind="rectangle" x="0" y="0" width="519" height="46" mode="Opaque" backcolor="#172554"/>
+    <element kind="image" x="12" y="2" width="125" height="42" scaleImage="RetainShape"><expression><![CDATA[$P{logo}]]></expression></element>
+    <element kind="textField" x="255" y="11" width="250" height="23" bold="true" fontSize="14" forecolor="#FFFFFF" hTextAlign="Right"><expression><![CDATA[$P{heading}]]></expression></element>
+    <element kind="staticText" x="0" y="67" width="110" height="20" bold="true"><text><![CDATA[Receipt No.]]></text></element><element kind="textField" x="130" y="67" width="220" height="20"><expression><![CDATA[$P{receipt_no}]]></expression></element>
+    <element kind="staticText" x="0" y="94" width="110" height="20" bold="true"><text><![CDATA[Payment Date]]></text></element><element kind="textField" x="130" y="94" width="300" height="20"><expression><![CDATA[$P{date}]]></expression></element>
+    <element kind="textField" x="0" y="130" width="110" height="20" bold="true"><expression><![CDATA[$P{party_label}]]></expression></element><element kind="textField" x="130" y="130" width="350" height="20" bold="true"><expression><![CDATA[$P{party}]]></expression></element>
+    <element kind="textField" x="0" y="157" width="110" height="20" bold="true"><expression><![CDATA[$P{related_label}]]></expression></element><element kind="textField" x="130" y="157" width="350" height="20"><expression><![CDATA[$P{related}]]></expression></element>
+    <element kind="rectangle" x="0" y="196" width="519" height="52" mode="Opaque" backcolor="#DCEAFB"/>
+    <element kind="staticText" x="14" y="210" width="230" height="25" bold="true" fontSize="13"><text><![CDATA[Amount Paid]]></text></element><element kind="textField" x="275" y="208" width="230" height="28" bold="true" fontSize="17" hTextAlign="Right"><expression><![CDATA[$P{amount}]]></expression></element>
+    <element kind="line" x="0" y="250" width="519" height="1"/><element kind="line" x="0" y="253" width="519" height="1"/>
+    <element kind="staticText" x="0" y="269" width="110" height="20"><text><![CDATA[Method]]></text></element><element kind="textField" x="130" y="269" width="300" height="20"><expression><![CDATA[$P{method}]]></expression></element>
+    <element kind="staticText" x="0" y="296" width="110" height="20"><text><![CDATA[Reference]]></text></element><element kind="textField" x="130" y="296" width="300" height="20"><expression><![CDATA[$P{reference}]]></expression></element>
+    <element kind="textField" x="0" y="335" width="150" height="20"><expression><![CDATA[$P{total_label}]]></expression></element><element kind="textField" x="310" y="335" width="209" height="20" hTextAlign="Right"><expression><![CDATA[$P{total}]]></expression></element>
+    <element kind="textField" x="0" y="362" width="150" height="20" bold="true"><expression><![CDATA[$P{balance_label}]]></expression></element><element kind="textField" x="310" y="362" width="209" height="20" bold="true" hTextAlign="Right"><expression><![CDATA[$P{balance}]]></expression></element>
+  </title>
+  <pageFooter height="18"><element kind="staticText" x="0" y="2" width="390" height="15" forecolor="#5B677A" fontSize="8"><text><![CDATA[NEXORA | Payment record from the system database]]></text></element></pageFooter>
+</jasperReport>

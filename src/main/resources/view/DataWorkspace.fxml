@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<fx:root type="VBox" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <HBox alignment="CENTER_LEFT" spacing="16" styleClass="workspace-header">
+            <children>
+                <VBox spacing="4">
+                    <children>
+                        <Label text="NEXORA / AGENCY WORKSPACE" styleClass="workspace-eyebrow" />
+                        <Label fx:id="heading" styleClass="workspace-heading" />
+                        <Label fx:id="databaseInfo" styleClass="workspace-database-info" />
+                    </children>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Label text="LIVE RECORDS" styleClass="workspace-badge" />
+            </children>
+            <padding><Insets top="18" right="22" bottom="18" left="22" /></padding>
+        </HBox>
+        <HBox alignment="CENTER_LEFT" spacing="14" styleClass="workspace-toolbar">
+            <children>
+                <Label text="Manage records" styleClass="workspace-section-title" />
+                <Region HBox.hgrow="ALWAYS" />
+                <TextField fx:id="search" promptText="Search this module" prefWidth="330" />
+            </children>
+        </HBox>
+        <TabPane fx:id="tabs" VBox.vgrow="ALWAYS" />
+    </children>
+</fx:root>

@@ -1,0 +1,331 @@
+.login-container{
+    -fx-background-color: #172554;
+}
+.login-form-panel {
+    -fx-background-color: #E7E9ED;
+}
+/*.login-form-panel {*/
+/*    -fx-background-color: #F8FAFC;*/
+/*}*/
+
+/* Headings */
+.form-title {
+    -fx-text-fill: #0F172A;
+}
+
+.form-subtitle {
+    -fx-text-fill: #64748B;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #334155;
+    -fx-font-weight: bold;
+}
+
+/* Email and Password Inputs */
+.input-field,
+.form-input {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #0F172A;
+    -fx-prompt-text-fill: #94A3B8;
+
+    -fx-border-color: #CBD5E1;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+
+    -fx-highlight-fill: #2563EB;
+    -fx-highlight-text-fill: #FFFFFF;
+}
+
+.input-field:hover,
+.form-input:hover {
+    -fx-border-color: #94A3B8;
+}
+
+.input-field:focused,
+.form-input:focused {
+    -fx-border-color: #2563EB;
+    -fx-background-color: #FFFFFF;
+}
+
+
+/* Show Password Button */
+.show-password-button {
+    -fx-background-color: #EFF6FF;
+    -fx-text-fill: #2563EB;
+    -fx-border-color: #DBEAFE;
+    /*-fx-font-weight: bold;*/
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.show-password-button:hover {
+    -fx-background-color: #DBEAFE;
+    -fx-text-fill: #1D4ED8;
+}
+
+/* Forgot Password */
+.action-link,
+.forgot-password-link {
+    -fx-text-fill: #2563EB;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+}
+
+.action-link:hover,
+.forgot-password-link:hover {
+    -fx-text-fill: #1D4ED8;
+    -fx-underline: true;
+}
+
+
+/* Login Button */
+.primary-button {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #1E40AF;
+}
+
+.window-controls-container {
+    -fx-background-color: #FFFFFF;
+}
+
+.window-button .ikonli-font-icon {
+    -fx-icon-color: #334155;
+}
+
+.minimize-button:hover {
+    -fx-background-color: #E2E8F0;
+}
+
+.dashboard-root,
+.dashboard-main,
+.dashboard-content {
+    -fx-background-color: #F8FAFC;
+}
+
+.top-bar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.top-bar-title,
+.profile-name,
+.date-label {
+    -fx-text-fill: #0F172A;
+}
+
+.profile-role,
+.footer-text {
+    -fx-text-fill: #64748B;
+}
+
+/*.search-container {*/
+/*    -fx-background-color: #F8FAFC;*/
+/*    -fx-border-color: #CBD5E1;*/
+/*}*/
+
+/*.search-container:focused-within {*/
+/*    -fx-border-color: #2563EB;*/
+/*}*/
+
+/*.search-field {*/
+/*    -fx-text-fill: #0F172A;*/
+/*    -fx-prompt-text-fill: #94A3B8;*/
+/*}*/
+
+.search-container {
+    -fx-background-color: #F8FAFC;
+    -fx-border-color: #CBD5E1;
+}
+
+.search-container:hover {
+    -fx-border-color: #60A5FA;
+}
+
+.search-container.focused-search {
+    -fx-border-color: #2563EB;
+    -fx-border-width: 2;
+}
+
+.search-icon,
+.top-bar-icon,
+.notification-button .ikonli-font-icon,
+.profile-container > .ikonli-font-icon {
+    -fx-icon-color: #475569;
+}
+
+.notification-button:hover,
+.profile-container:hover {
+    -fx-background-color: #EFF6FF;
+}
+
+.footer {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1 0 0 0;
+}
+
+.dashboard-main .separator .line {
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* User Accounts */
+.user-accounts-root {
+    -fx-background-color: #f7f9fc;
+}
+
+.page-title {
+    -fx-text-fill: #111827;
+}
+
+.page-subtitle {
+    -fx-text-fill: #64748b;
+}
+
+.primary-button-user {
+    -fx-background-color: #2864e8;
+}
+
+.primary-button-user:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.account-tabs {
+    -fx-border-color: transparent transparent #e2e8f0 transparent;
+}
+
+.account-tabs .tab .tab-label {
+    -fx-text-fill: #64748b;
+}
+
+.account-tabs .tab:selected {
+    -fx-border-color: transparent transparent #2864e8 transparent;
+}
+
+.account-tabs .tab:selected .tab-label {
+    -fx-text-fill: #2563eb;
+    -fx-font-weight: bold;
+}
+
+.content-card {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+}
+
+.field-label {
+    -fx-text-fill: #334155;
+}
+
+.search-field-user,
+.filter-combo {
+    -fx-background-color: white;
+    -fx-border-color: #dbe3ef;
+    -fx-text-fill: #1e293b;
+}
+
+.search-field-user:focused,
+.filter-combo:focused {
+    -fx-border-color: #2864e8;
+}
+
+.secondary-button {
+    -fx-background-color: white;
+    -fx-border-color: #dbe3ef;
+    -fx-text-fill: #1e293b;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #f8fafc;
+}
+
+.accounts-table {
+    -fx-background-color: white;
+}
+
+.accounts-table .column-header-background {
+    -fx-background-color: #f8fafc;
+}
+
+.accounts-table .column-header .label {
+    -fx-text-fill: #64748b;
+}
+
+.accounts-table .table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #e5edf5 transparent;
+}
+
+.accounts-table .table-row-cell:hover {
+    -fx-background-color: #f8fbff;
+}
+
+.accounts-table .table-row-cell:selected {
+    -fx-background-color: #eff6ff;
+}
+
+.accounts-table .table-cell {
+    -fx-text-fill: #1e293b;
+}
+
+.record-count {
+    -fx-text-fill: #64748b;
+}
+
+.pagination-button {
+    -fx-background-color: #e2e8f0;
+    -fx-text-fill: #475569;
+}
+
+.pagination-button:hover {
+    -fx-background-color: #cbd5e1;
+}
+
+
+.field-label-add-user {
+    -fx-text-fill: #334155;
+}
+
+.user-add-field,
+.filter-combo-add-user {
+    -fx-background-color: white;
+    -fx-border-color: #dbe3ef;
+    -fx-text-fill: #1e293b;
+}
+
+.user-add-field:focused,
+.filter-combo-add-user:focused {
+    -fx-border-color: #2864e8;
+}
+
+/* notification centre */
+.notif-tabs {
+    -fx-border-color: transparent transparent #e2e8f0 transparent;
+}
+
+.notif-tab {
+    -fx-text-fill: #64748b;
+}
+
+.notif-tab-active {
+    -fx-text-fill: #2563eb;
+    -fx-border-color: transparent transparent #2563eb transparent;
+}
+
+.unread-dot {
+    -fx-background-color: #2563eb;
+}
+

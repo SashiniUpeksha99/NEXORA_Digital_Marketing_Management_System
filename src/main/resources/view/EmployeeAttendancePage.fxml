@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeAttendancePageController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="My attendance" styleClass="page-title"/>
+        <Label text="View your attendance and request corrections." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children></children></FlowPane>
+    </children></HBox><FlowPane hgap="12" vgap="12"><children><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Check in" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Check out" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Working time" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="195" styleClass="role-metric"><children><Label text="Verification" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox></children></FlowPane><VBox spacing="12" styleClass="role-card"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Today&#x27;s attendance" styleClass="role-section-title"/><Label text="No attendance recorded for today." styleClass="role-muted"/><Button text="Record check in" userData="Record check in" onAction="#notice" styleClass="primary-button-user" style="-fx-text-fill: white;"/><Button text="Record check out" userData="Record check out" onAction="#notice" styleClass="secondary-button"/><Button text="Request a correction" userData="Request a correction" onAction="#notice" styleClass="secondary-button"/></children></VBox></children>
+  </VBox></content>
+</ScrollPane>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeTasksController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="My task board" styleClass="page-title"/>
+        <Label text="View and update your assigned work." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children><Button text="My performance" userData="EmployeePerformance" onAction="#openPage" styleClass="secondary-button"/></children></FlowPane>
+    </children></HBox><FlowPane hgap="12" vgap="12"><children><VBox spacing="12" styleClass="role-board-column" minHeight="350" prefWidth="205"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="To Do" styleClass="role-section-title"/><Label text="No tasks in this stage." styleClass="role-muted"/></children></VBox><VBox spacing="12" styleClass="role-board-column" minHeight="350" prefWidth="205"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="In Progress" styleClass="role-section-title"/><Label text="No tasks in this stage." styleClass="role-muted"/></children></VBox><VBox spacing="12" styleClass="role-board-column" minHeight="350" prefWidth="205"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Review" styleClass="role-section-title"/><Label text="No tasks in this stage." styleClass="role-muted"/></children></VBox><VBox spacing="12" styleClass="role-board-column" minHeight="350" prefWidth="205"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Completed" styleClass="role-section-title"/><Label text="No tasks in this stage." styleClass="role-muted"/></children></VBox></children></FlowPane><Button text="Open assigned task" userData="EmployeeTaskDetails" onAction="#openPage" styleClass="secondary-button"/></children>
+  </VBox></content>
+</ScrollPane>

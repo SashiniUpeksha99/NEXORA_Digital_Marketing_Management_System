@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="617.0" prefWidth="1090.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddPayrollFormController">
+    <children>
+          <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="12" styleClass="page-header">
+              <children>
+                  <HBox alignment="CENTER_LEFT" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" spacing="12" VBox.vgrow="ALWAYS">
+                      <children>
+                          <VBox maxHeight="1.7976931348623157E308" spacing="4" HBox.hgrow="ALWAYS">
+                              <children>
+                                  <Label styleClass="page-title" text="Add Payroll Run" />
+                                  <Label styleClass="page-subtitle" text="Create A New Record.  Fields Marked * Are Required" />
+                              </children>
+                          </VBox>
+                      </children>
+                  </HBox>
+                  <TabPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+                      <tabs>
+                          <Tab text="General">
+                     <content>
+                            <VBox alignment="TOP_CENTER" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" styleClass="content-card">
+                                <children>
+                              <GridPane hgap="24" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" vgap="14" VBox.vgrow="ALWAYS">
+                                 <columnConstraints>
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                 </columnConstraints>
+                                 <children>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Employee *" />
+                                          <ComboBox fx:id="cmbEmployee" maxWidth="1.7976931348623157E308" promptText="Nethmi Jayawardena" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Payroll Period *" />
+                                          <ComboBox fx:id="cmbPayrollPeriod" maxWidth="1.7976931348623157E308" promptText="September 2026" styleClass="filter-combo-add-user">
+                                             <items>
+                                                <FXCollections fx:factory="observableArrayList">
+                                                   <String fx:value="September 2026" />
+                                                   <String fx:value="August 2026" />
+                                                   <String fx:value="July 2026" />
+                                                </FXCollections>
+                                             </items>
+                                          </ComboBox>
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Basic Salary *" />
+                                          <TextField fx:id="txtBasicSalary" maxWidth="1.7976931348623157E308" promptText="85,000.00 LKR" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Allowances" />
+                                          <TextField fx:id="txtAllowances" maxWidth="1.7976931348623157E308" promptText="10,000.00 LKR" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Deductions" />
+                                          <TextField fx:id="txtDeductions" maxWidth="1.7976931348623157E308" promptText="5,000.00 LKR" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Paid Attendance Days" />
+                                          <TextField fx:id="txtPaidAttendanceDays" maxWidth="1.7976931348623157E308" promptText="22" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="3">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Approved Leave Days" />
+                                          <TextField fx:id="txtApprovedLeaveDays" maxWidth="1.7976931348623157E308" promptText="2" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="3">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Unpaid Leave Days" />
+                                          <TextField fx:id="txtUnpaidLeaveDays" maxWidth="1.7976931348623157E308" promptText="0" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.hgrow="ALWAYS" GridPane.rowIndex="4">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Net Salary" />
+                                          <TextField fx:id="txtNetSalary" disable="true" maxWidth="1.7976931348623157E308" promptText="90,000.00 LKR (calculated)" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS" GridPane.rowIndex="4">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Status *" />
+                                          <ComboBox fx:id="cmbStatus" maxWidth="1.7976931348623157E308" promptText="Draft" styleClass="filter-combo-add-user">
+                                             <items>
+                                                <FXCollections fx:factory="observableArrayList">
+                                                   <String fx:value="Draft" />
+                                                   <String fx:value="Processed" />
+                                                   <String fx:value="Paid" />
+                                                   <String fx:value="Cancelled" />
+                                                </FXCollections>
+                                             </items>
+                                          </ComboBox>
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <rowConstraints>
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                 </rowConstraints>
+                                 <VBox.margin>
+                                    <Insets left="10.0" right="10.0" />
+                                 </VBox.margin>
+                              </GridPane>
+                                    <HBox alignment="CENTER" fillHeight="false" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" styleClass="table-footer" VBox.vgrow="ALWAYS">
+                                        <children>
+                                            <Button fx:id="btnCancel" alignment="CENTER" contentDisplay="CENTER" onAction="#cancelOnAction" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Cancel" HBox.hgrow="ALWAYS">
+                                                <cursor>
+                                                    <Cursor fx:constant="HAND" />
+                                                </cursor>
+                                                <HBox.margin>
+                                                    <Insets right="5.0" />
+                                                </HBox.margin>
+                                            </Button>
+                                            <Region layoutX="571.0" layoutY="10.0" maxWidth="1.7976931348623157E308" prefHeight="39.0" prefWidth="24.0" />
+                                            <Label fx:id="lblRecordCount" prefHeight="39.0" prefWidth="312.0" styleClass="record-count" text="Changes Are Validated Before Saving." HBox.hgrow="ALWAYS" />
+                                            <Region maxHeight="1.7976931348623157E308" prefHeight="39.0" prefWidth="205.0" HBox.hgrow="ALWAYS" />
+                                            <Button fx:id="btnSave" alignment="CENTER" contentDisplay="CENTER" onAction="#saveNewPayrollOnAction" prefHeight="39.0" prefWidth="120.0" styleClass="pagination-button" text="Save" HBox.hgrow="ALWAYS">
+                                                <cursor>
+                                                    <Cursor fx:constant="HAND" />
+                                                </cursor>
+                                            </Button>
+                                        </children>
+                                        <VBox.margin>
+                                            <Insets top="40.0" />
+                                        </VBox.margin>
+                                    </HBox>
+                                </children>
+                           <padding>
+                              <Insets top="10.0" />
+                           </padding>
+                            </VBox>
+                     </content>
+                  </Tab>
+                      </tabs>
+                      <cursor>
+                          <Cursor fx:constant="HAND" />
+                      </cursor>
+                  </TabPane>
+              </children>
+          </VBox>
+    </children>
+</StackPane>

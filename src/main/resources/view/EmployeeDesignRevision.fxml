@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.EmployeeDesignRevisionController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="My design revision" styleClass="page-title"/>
+        <Label text="Update design progress and submit your revision." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children></children></FlowPane>
+    </children></HBox><VBox spacing="12" styleClass="role-card"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Details" styleClass="role-section-title"/><FlowPane hgap="16" vgap="16"><children><VBox spacing="6" minWidth="240" prefWidth="315" styleClass="role-field"><children><Label text="Campaign" styleClass="field-label-add-user"/><ComboBox maxWidth="1.7976931348623157E308" promptText="Select" styleClass="filter-combo-add-user"/></children></VBox><VBox spacing="6" minWidth="240" prefWidth="315" styleClass="role-field"><children><Label text="Design item" styleClass="field-label-add-user"/><TextField promptText="Enter value" styleClass="user-add-field"/></children></VBox><VBox spacing="6" minWidth="240" prefWidth="315" styleClass="role-field"><children><Label text="Version" styleClass="field-label-add-user"/><TextField promptText="Enter value" styleClass="user-add-field"/></children></VBox><VBox spacing="6" minWidth="240" prefWidth="315" styleClass="role-field"><children><Label text="Progress / status" styleClass="field-label-add-user"/><ComboBox maxWidth="1.7976931348623157E308" promptText="Select" styleClass="filter-combo-add-user"/></children></VBox><VBox spacing="6" minWidth="240" prefWidth="315" styleClass="role-field"><children><Label text="Description / feedback" styleClass="field-label-add-user"/><TextArea prefRowCount="3" wrapText="true" promptText="Enter details" styleClass="user-add-field"/></children></VBox></children></FlowPane><FlowPane hgap="10" vgap="8"><children><Button text="Cancel" userData="EmployeeDesign" onAction="#openPage" styleClass="secondary-button"/><Button text="Media library" userData="EmployeeMediaLibrary" onAction="#openPage" styleClass="secondary-button"/><Button text="Submit for review" userData="Submit for review" onAction="#notice" styleClass="primary-button-user" style="-fx-text-fill: white;"/></children></FlowPane></children></VBox></children>
+  </VBox></content>
+</ScrollPane>

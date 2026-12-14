@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ManagerOperationsController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="Agency operations" styleClass="page-title"/>
+        <Label text="Projects, campaigns and recent activity." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children></children></FlowPane>
+    </children></HBox><FlowPane hgap="8" vgap="8"><children><Button text="Overview" userData="ManagerOverview" onAction="#openPage" styleClass="secondary-button"/><Button text="Performance" userData="ManagerPerformance" onAction="#openPage" styleClass="secondary-button"/></children></FlowPane><FlowPane hgap="12" vgap="12"><children><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Draft campaigns" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Scheduled campaigns" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="Active campaigns" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox><VBox spacing="5" minWidth="180" prefWidth="230" styleClass="role-metric"><children><Label text="At risk projects" styleClass="role-muted"/><Label text="—" styleClass="role-metric-value"/></children></VBox></children></FlowPane><FlowPane hgap="12" vgap="12"><children><VBox spacing="12" styleClass="role-card" prefWidth="620"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Team delivery" styleClass="role-section-title"/><TableView minHeight="180" prefHeight="250" styleClass="role-table" VBox.vgrow="ALWAYS">
+      <columns><TableColumn text="Project" minWidth="80" prefWidth="110"/><TableColumn text="Progress" minWidth="80" prefWidth="135"/><TableColumn text="Owner" minWidth="80" prefWidth="110"/><TableColumn text="Status" minWidth="80" prefWidth="110"/></columns>
+      <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+      <placeholder><Label text="No project progress recorded."/></placeholder>
+    </TableView></children></VBox><VBox spacing="12" styleClass="role-card" prefWidth="330"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Recent activity" styleClass="role-section-title"/><Label text="Client, payment and approval activity will appear here." wrapText="true" styleClass="role-muted"/><Button text="View projects" userData="ProjectAndTaskContainer" onAction="#openPage" styleClass="primary-button-user" style="-fx-text-fill: white;"/><Button text="View campaigns" userData="CampaignContainer" onAction="#openPage" styleClass="secondary-button"/></children></VBox></children></FlowPane></children>
+  </VBox></content>
+</ScrollPane>

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddDesignFormController">
+    <children>
+        <VBox spacing="12" styleClass="page-header">
+            <padding><Insets bottom="18" left="20" right="20" top="18" /></padding>
+            <children>
+                <VBox spacing="4"><children><Label styleClass="page-title" text="Add Design Request" /><Label styleClass="page-subtitle" text=" Create a new record. Fields marked * are required" wrapText="true" /></children></VBox>
+                <TabPane fx:id="tabForm" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS"><tabs><Tab text="General">
+                     <content>
+                        <VBox prefHeight="405" spacing="16" styleClass="content-card">
+                           <padding>
+                              <Insets bottom="18" left="18" right="18" top="18" />
+                           </padding>
+                           <children>
+                              <GridPane hgap="24" maxWidth="1.7976931348623157E308" vgap="16">
+                                 <columnConstraints>
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                 </columnConstraints>
+                                 <children>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Internal reviewer" />
+                                          <ComboBox fx:id="cmbReviewer1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select internal reviewer" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Status" />
+                                          <ComboBox fx:id="cmbStatus1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select status" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <rowConstraints>
+                                    <RowConstraints />
+                                 </rowConstraints>
+                              </GridPane>
+                              <GridPane hgap="24" maxWidth="1.7976931348623157E308" vgap="16">
+                                 <columnConstraints>
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                 </columnConstraints>
+                                 <children>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Design title *" />
+                                          <TextField fx:id="txtDesignTitle1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter design title" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Client *" />
+                                          <ComboBox fx:id="cmbClient1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select client" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Campaign *" />
+                                          <ComboBox fx:id="cmbCampaign1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select campaign" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Assigned designer *" />
+                                          <ComboBox fx:id="cmbDesigner1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select assigned designer" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Design type *" />
+                                          <ComboBox fx:id="cmbDesignType1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select design type" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Dimensions *" />
+                                          <TextField fx:id="txtDimensions1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter dimensions" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Format *" />
+                                          <ComboBox fx:id="cmbFormat1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select format" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Requirements *" />
+                                          <TextArea fx:id="txaRequirements1" maxWidth="1.7976931348623157E308" prefRowCount="2" promptText="Enter requirements" styleClass="user-add-field" wrapText="true" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Due date *" />
+                                          <DatePicker fx:id="dtpDueDate1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select date" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Revision number" />
+                                          <TextField fx:id="txtRevisionNumber1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter revision number" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="5">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Revision feedback" />
+                                          <TextArea fx:id="txaFeedback1" maxWidth="1.7976931348623157E308" prefRowCount="2" promptText="Enter revision feedback" styleClass="user-add-field" wrapText="true" />
+                                       </children>
+                                    </VBox>
+                                    <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="5">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Attachments" />
+                                          <TextField fx:id="txtAttachments1" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter attachments" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <rowConstraints>
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                 </rowConstraints>
+                              </GridPane>
+                              <Region maxHeight="1.7976931348623157E308" prefHeight="200.0" prefWidth="200.0" VBox.vgrow="ALWAYS" />
+                              <HBox alignment="CENTER_LEFT" spacing="12">
+                                 <children>
+                                    <Button fx:id="btnCancel" onAction="#cancelOnAction" styleClass="secondary-button" text="Cancel" />
+                                    <Label styleClass="page-subtitle" text="Changes are validated before saving." />
+                                    <Region HBox.hgrow="ALWAYS" />
+                                    <Button fx:id="btnSave" onAction="#saveOnAction" style="-fx-text-fill: white; -fx-min-width: 100;" styleClass="primary-button-user" text="Save" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" />
+                                 </VBox.margin>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </content></Tab></tabs></TabPane>
+            </children>
+         <StackPane.margin>
+            <Insets bottom="20.0" />
+         </StackPane.margin>
+        </VBox>
+    </children>
+</StackPane>

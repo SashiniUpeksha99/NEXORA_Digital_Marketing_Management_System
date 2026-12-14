@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport name="Nexora_quotation_document" language="java" pageWidth="595" pageHeight="842" columnWidth="519" leftMargin="38" rightMargin="38" topMargin="28" bottomMargin="28" whenNoDataType="AllSectionsNoDetail">
+  <parameter name="logo" class="java.net.URL"/>
+  <parameter name="document_no" class="java.lang.String"/>
+  <parameter name="client" class="java.lang.String"/>
+  <parameter name="contact" class="java.lang.String"/>
+  <parameter name="email" class="java.lang.String"/>
+  <parameter name="package_name" class="java.lang.String"/>
+  <parameter name="date_label" class="java.lang.String"/>
+  <parameter name="date_value" class="java.lang.String"/>
+  <parameter name="due_label" class="java.lang.String"/>
+  <parameter name="due_value" class="java.lang.String"/>
+  <parameter name="subtotal" class="java.lang.String"/>
+  <parameter name="discount" class="java.lang.String"/>
+  <parameter name="total" class="java.lang.String"/>
+  <parameter name="paid" class="java.lang.String"/>
+  <parameter name="balance" class="java.lang.String"/>
+  <parameter name="status" class="java.lang.String"/>
+  <field name="service" class="java.lang.String"/>
+  <field name="description" class="java.lang.String"/>
+  <field name="quantity" class="java.lang.String"/>
+  <field name="unit_price" class="java.lang.String"/>
+  <field name="line_total" class="java.lang.String"/>
+  <title height="205">
+    <element kind="rectangle" x="0" y="0" width="519" height="45" mode="Opaque" backcolor="#172554"/>
+    <element kind="image" x="12" y="2" width="125" height="42" scaleImage="RetainShape"><expression><![CDATA[$P{logo}]]></expression></element>
+    <element kind="staticText" x="335" y="10" width="165" height="26" forecolor="#FFFFFF" bold="true" fontSize="16" hTextAlign="Right"><text><![CDATA[QUOTATION]]></text></element>
+    <element kind="staticText" x="0" y="57" width="90" height="18" bold="true"><text><![CDATA[Document No.]]></text></element>
+    <element kind="textField" x="95" y="57" width="170" height="18"><expression><![CDATA[$P{document_no}]]></expression></element>
+    <element kind="staticText" x="290" y="57" width="60" height="18" bold="true"><text><![CDATA[Status]]></text></element>
+    <element kind="textField" x="350" y="57" width="169" height="18"><expression><![CDATA[$P{status}]]></expression></element>
+    <element kind="staticText" x="0" y="82" width="100" height="18" bold="true"><text><![CDATA[Bill To]]></text></element>
+    <element kind="textField" x="0" y="105" width="310" height="19" bold="true" fontSize="12"><expression><![CDATA[$P{client}]]></expression></element>
+    <element kind="textField" x="0" y="125" width="310" height="17"><expression><![CDATA[$P{contact}]]></expression></element>
+    <element kind="textField" x="0" y="143" width="310" height="17"><expression><![CDATA[$P{email}]]></expression></element>
+    <element kind="staticText" x="320" y="88" width="75" height="17" bold="true"><text><![CDATA[Package]]></text></element>
+    <element kind="textField" x="395" y="88" width="124" height="18"><expression><![CDATA[$P{package_name}]]></expression></element>
+    <element kind="textField" x="320" y="114" width="75" height="17" bold="true"><expression><![CDATA[$P{date_label}]]></expression></element>
+    <element kind="textField" x="395" y="114" width="124" height="17"><expression><![CDATA[$P{date_value}]]></expression></element>
+    <element kind="textField" x="320" y="139" width="75" height="17" bold="true"><expression><![CDATA[$P{due_label}]]></expression></element>
+    <element kind="textField" x="395" y="139" width="124" height="17"><expression><![CDATA[$P{due_value}]]></expression></element>
+    <element kind="staticText" x="0" y="177" width="519" height="18" forecolor="#5B677A" fontSize="9"><text><![CDATA[Item details and agreed prices (LKR)]]></text></element>
+  </title>
+  <columnHeader height="30"><element kind="rectangle" x="0" y="0" width="519" height="30" mode="Opaque" backcolor="#EDF2F7"/>
+    <element kind="staticText" x="5" y="6" width="105" height="20" forecolor="#24324D" bold="true"><text><![CDATA[Service]]></text></element>
+    <element kind="staticText" x="110" y="6" width="175" height="20" forecolor="#24324D" bold="true"><text><![CDATA[Description]]></text></element>
+    <element kind="staticText" x="285" y="6" width="45" height="20" forecolor="#24324D" bold="true"><text><![CDATA[Qty]]></text></element>
+    <element kind="staticText" x="330" y="6" width="90" height="20" forecolor="#24324D" bold="true"><text><![CDATA[Unit Price]]></text></element>
+    <element kind="staticText" x="420" y="6" width="95" height="20" forecolor="#24324D" bold="true"><text><![CDATA[Amount]]></text></element>
+  </columnHeader>
+  <detail><band height="40"><element kind="line" x="0" y="39" width="519" height="1" forecolor="#CED7E2"/>
+    <element kind="textField" x="5" y="5" width="105" height="30" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{service}]]></expression></element>
+    <element kind="textField" x="110" y="5" width="175" height="30" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{description}]]></expression></element>
+    <element kind="textField" x="285" y="5" width="45" height="30" fontSize="9"><expression><![CDATA[$F{quantity}]]></expression></element>
+    <element kind="textField" x="330" y="5" width="90" height="30" fontSize="9"><expression><![CDATA[$F{unit_price}]]></expression></element>
+    <element kind="textField" x="420" y="5" width="95" height="30" fontSize="9"><expression><![CDATA[$F{line_total}]]></expression></element>
+  </band></detail>
+  <summary height="145">
+    <element kind="staticText" x="330" y="8" width="95" height="18"><text><![CDATA[Subtotal]]></text></element><element kind="textField" x="425" y="8" width="94" height="18" hTextAlign="Right"><expression><![CDATA[$P{subtotal}]]></expression></element>
+    <element kind="staticText" x="330" y="30" width="95" height="18"><text><![CDATA[Discount]]></text></element><element kind="textField" x="425" y="30" width="94" height="18" hTextAlign="Right"><expression><![CDATA[$P{discount}]]></expression></element>
+    <element kind="rectangle" x="320" y="53" width="199" height="26" mode="Opaque" backcolor="#DCEAFB"/>
+    <element kind="staticText" x="330" y="57" width="95" height="18" bold="true"><text><![CDATA[Total]]></text></element><element kind="textField" x="425" y="57" width="94" height="18" bold="true" hTextAlign="Right"><expression><![CDATA[$P{total}]]></expression></element>
+    <element kind="line" x="320" y="80" width="199" height="1"/><element kind="line" x="320" y="83" width="199" height="1"/>
+    <element kind="staticText" x="330" y="86" width="95" height="18"><text><![CDATA[Paid]]></text></element><element kind="textField" x="425" y="86" width="94" height="18" hTextAlign="Right"><expression><![CDATA[$P{paid}]]></expression></element>
+    <element kind="staticText" x="330" y="108" width="95" height="18" bold="true"><text><![CDATA[Balance]]></text></element><element kind="textField" x="425" y="108" width="94" height="18" bold="true" hTextAlign="Right"><expression><![CDATA[$P{balance}]]></expression></element>
+  </summary>
+  <pageFooter height="18"><element kind="staticText" x="0" y="2" width="360" height="15" forecolor="#5B677A" fontSize="8"><text><![CDATA[NEXORA | Digital Marketing Management System]]></text></element><element kind="textField" x="450" y="2" width="69" height="15" fontSize="8"><expression><![CDATA["Page " + $V{PAGE_NUMBER}]]></expression></element></pageFooter>
+</jasperReport>

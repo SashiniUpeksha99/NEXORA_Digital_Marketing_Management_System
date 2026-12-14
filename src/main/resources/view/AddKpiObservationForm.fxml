@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddKpiObservationFormController">
+  <children>
+    <VBox spacing="12" styleClass="page-header">
+      <padding><Insets top="18" right="20" bottom="18" left="20" /></padding>
+      <children>
+        <VBox spacing="4"><children><Label styleClass="page-title" text="Add KPI Observation" /><Label styleClass="page-subtitle" text="KPI Observations / Create a new record | Fields marked * are required" wrapText="true" /></children></VBox>
+        <TabPane fx:id="tabForm" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS"><tabs><Tab text="General"><content><ScrollPane fitToWidth="true" hbarPolicy="NEVER"><content><VBox spacing="16" styleClass="content-card" prefHeight="405"><padding><Insets top="18" right="18" bottom="18" left="18" /></padding><children><GridPane hgap="24" vgap="16" maxWidth="1.7976931348623157E308"><columnConstraints><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /></columnConstraints><children><VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="Campaign *" /><ComboBox fx:id="cmbCampaign" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select campaign" styleClass="filter-combo-add-user" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="Platform *" /><ComboBox fx:id="cmbPlatform" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select platform" styleClass="filter-combo-add-user" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1"><children><Label styleClass="field-label-add-user" text="Period start *" /><DatePicker fx:id="dtpPeriodStart" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select date" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1"><children><Label styleClass="field-label-add-user" text="Period end *" /><DatePicker fx:id="dtpPeriodEnd" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select date" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2"><children><Label styleClass="field-label-add-user" text="Impressions *" /><TextField fx:id="txtImpressions" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter impressions" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2"><children><Label styleClass="field-label-add-user" text="Reach *" /><TextField fx:id="txtReach" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter reach" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3"><children><Label styleClass="field-label-add-user" text="Engagements" /><TextField fx:id="txtEngagements" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter engagements" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3"><children><Label styleClass="field-label-add-user" text="Clicks *" /><TextField fx:id="txtClicks" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter clicks" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="4"><children><Label styleClass="field-label-add-user" text="Conversions" /><TextField fx:id="txtConversions" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter conversions" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="5"><children><Label styleClass="field-label-add-user" text="Ad spend" /><TextField fx:id="txtAdSpend" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter ad spend" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="5"><children><Label styleClass="field-label-add-user" text="Attributed sales revenue" /><TextField fx:id="txtAttributedRevenue" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter attributed sales revenue" styleClass="user-add-field" /></children></VBox></children></GridPane></children></VBox></content></ScrollPane></content></Tab>
+<Tab text="Additional details"><content><ScrollPane fitToWidth="true" hbarPolicy="NEVER"><content><VBox spacing="16" styleClass="content-card" prefHeight="405"><padding><Insets top="18" right="18" bottom="18" left="18" /></padding><children><GridPane hgap="24" vgap="16" maxWidth="1.7976931348623157E308"><columnConstraints><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /></columnConstraints><children><VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="New followers" /><TextField fx:id="txtNewFollowers" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter new followers" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="Source / evidence" /><TextField fx:id="txtSourceEvidence" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter source / evidence" styleClass="user-add-field" /></children></VBox></children></GridPane></children></VBox></content></ScrollPane></content></Tab></tabs></TabPane>
+        <HBox alignment="CENTER_LEFT" spacing="12"><children><Button fx:id="btnCancel" onAction="#cancelOnAction" styleClass="secondary-button" text="Cancel" /><Region HBox.hgrow="ALWAYS" /><Label styleClass="page-subtitle" text="UI layout only; saving is connected later." /><Button fx:id="btnSave" onAction="#saveOnAction" styleClass="primary-button-user" style="-fx-text-fill: white; -fx-min-width: 100;" text="Save" /></children></HBox>
+      </children>
+    </VBox>
+  </children>
+</StackPane>

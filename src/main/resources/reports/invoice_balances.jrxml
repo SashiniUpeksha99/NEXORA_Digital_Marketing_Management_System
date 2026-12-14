@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+  <jasperReport name="Nexora_invoice_balances" language="java" pageWidth="842" pageHeight="595" orientation="Landscape" columnWidth="770" leftMargin="36" rightMargin="36" topMargin="28" bottomMargin="28" whenNoDataType="AllSectionsNoDetail">
+  <parameter name="logo" class="java.net.URL"/>
+  <field name="invoice" class="java.lang.String"/>
+  <field name="client" class="java.lang.String"/>
+  <field name="package" class="java.lang.String"/>
+  <field name="total" class="java.lang.String"/>
+  <field name="paid" class="java.lang.String"/>
+  <field name="balance" class="java.lang.String"/>
+  <field name="status" class="java.lang.String"/>
+  <title height="94">
+    <element kind="rectangle" x="0" y="0" width="770" height="38" mode="Opaque" backcolor="#172554"/>
+    <element kind="image" x="12" y="2" width="125" height="34" scaleImage="RetainShape"><expression><![CDATA[$P{logo}]]></expression></element>
+    <element kind="staticText" x="0" y="48" width="770" height="30" forecolor="#172554" bold="true" fontSize="18"><text><![CDATA[Invoice Balances]]></text></element>
+    <element kind="staticText" x="0" y="78" width="770" height="15" forecolor="#5B677A" fontSize="9"><text><![CDATA[Business report generated from application records]]></text></element>
+  </title>
+  <columnHeader height="27"><element kind="rectangle" x="0" y="0" width="770" height="27" mode="Opaque" backcolor="#EDF2F7"/>
+      <element kind="staticText" x="0" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[invoice]]></text></element>
+      <element kind="staticText" x="110" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[client]]></text></element>
+      <element kind="staticText" x="220" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[package]]></text></element>
+      <element kind="staticText" x="330" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[total]]></text></element>
+      <element kind="staticText" x="440" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[paid]]></text></element>
+      <element kind="staticText" x="550" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[balance]]></text></element>
+      <element kind="staticText" x="660" y="3" width="110" height="20" forecolor="#24324D" bold="true" fontSize="9"><text><![CDATA[status]]></text></element>
+  </columnHeader>
+  <detail><band height="40"><element kind="line" x="0" y="39" width="770" height="1" forecolor="#CED7E2"/>
+      <element kind="textField" x="0" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{invoice}]]></expression></element>
+      <element kind="textField" x="110" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{client}]]></expression></element>
+      <element kind="textField" x="220" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{package}]]></expression></element>
+      <element kind="textField" x="330" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{total}]]></expression></element>
+      <element kind="textField" x="440" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{paid}]]></expression></element>
+      <element kind="textField" x="550" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{balance}]]></expression></element>
+      <element kind="textField" x="660" y="4" width="110" height="32" textAdjust="StretchHeight" fontSize="9"><expression><![CDATA[$F{status}]]></expression></element>
+  </band></detail>
+  <pageFooter height="20"><element kind="staticText" x="0" y="3" width="500" height="16" forecolor="#5B677A" fontSize="8"><text><![CDATA[NEXORA | Business report]]></text></element><element kind="textField" x="670" y="3" width="100" height="16" fontSize="8"><expression><![CDATA["Page " + $V{PAGE_NUMBER}]]></expression></element></pageFooter>
+</jasperReport>

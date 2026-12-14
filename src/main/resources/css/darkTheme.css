@@ -1,0 +1,315 @@
+.login-container{
+    -fx-background-color: #0B1120;
+}
+/* Main Login Panel */
+.login-form-panel {
+    -fx-background-color: #111D35;
+}
+
+/* Headings */
+.form-title {
+    -fx-text-fill: #F8FAFC;
+}
+
+.form-subtitle {
+    -fx-text-fill: #9EADC5;
+}
+
+/* Form Labels */
+.form-label {
+    -fx-text-fill: #CBD5E1;
+    -fx-font-weight: bold;
+}
+
+/* Email and Password Inputs */
+.input-field,
+.form-input {
+    -fx-background-color: #1C2B45;
+    -fx-text-fill: #F8FAFC;
+    -fx-prompt-text-fill: #8494AD;
+    -fx-border-color: #344563;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.input-field:focused,
+.form-input:focused {
+    -fx-border-color: #168BFF;
+}
+
+/* Show Password Button */
+.show-password-button {
+    -fx-background-color: #253753;
+    -fx-text-fill: #E2E8F0;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    /*-fx-font-weight: bold;*/
+}
+
+.show-password-button:hover {
+    -fx-background-color: #344563;
+}
+.show-password-button:pressed {
+    -fx-background-color: #253753;
+}
+
+/* Forgot Password */
+.action-link {
+    -fx-text-fill: #38BDF8;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+}
+
+.action-link:hover {
+    -fx-text-fill: #7DD3FC;
+    -fx-underline: true;
+}
+
+/* Error Label */
+.error-label {
+    -fx-text-fill: #FB7185;
+}
+
+/* Login Button */
+.primary-button {
+    -fx-background-color: #168BFF;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 10px;
+    -fx-font-weight: bold;
+
+}
+
+.primary-button:hover {
+    -fx-background-color: #0074E8;
+}
+
+.primary-button:pressed {
+    -fx-background-color: #005FCC;
+}
+.window-controls-container {
+    -fx-background-color: #0F172A;
+}
+
+.window-button .ikonli-font-icon {
+    -fx-icon-color: #F8FAFC;
+}
+
+.minimize-button:hover {
+    -fx-background-color: #334155;
+}
+
+.dashboard-root,
+.dashboard-main,
+.dashboard-content {
+    -fx-background-color: #0B1220;
+}
+.top-bar {
+    -fx-background-color: #111C30;
+    -fx-border-color: #29364D;
+    -fx-border-width: 0 0 1 0;
+}
+
+.top-bar-title,
+.profile-name,
+.date-label {
+    -fx-text-fill: #F8FAFC;
+}
+
+.profile-role,
+.footer-text {
+    -fx-text-fill: #94A3B8;
+}
+
+.search-container {
+    -fx-background-color: #1E293B;
+    -fx-border-color: #334155;
+}
+
+.search-container:hover {
+    -fx-border-color: #60A5FA;
+}
+
+.search-container.focused-search {
+    -fx-border-color: #38BDF8;
+    -fx-border-width: 2;
+}
+
+/*.search-container {*/
+/*    -fx-background-color: #1E293B;*/
+/*    -fx-border-color: #334155;*/
+/*}*/
+
+/*.search-container:focused-within {*/
+/*    -fx-border-color: #38BDF8;*/
+/*}*/
+
+/*.search-field {*/
+/*    -fx-text-fill: #F8FAFC;*/
+/*    -fx-prompt-text-fill: #94A3B8;*/
+/*}*/
+
+.search-icon,
+.top-bar-icon,
+.notification-button .ikonli-font-icon,
+.profile-container > .ikonli-font-icon {
+    -fx-icon-color: #CBD5E1;
+}
+
+.notification-button:hover,
+.profile-container:hover {
+    -fx-background-color: #1E293B;
+}
+
+.footer {
+    -fx-background-color: #111C30;
+    -fx-border-color: #29364D;
+    -fx-border-width: 1 0 0 0;
+}
+
+.dashboard-main .separator .line {
+    -fx-border-color: #29364D;
+    -fx-border-width: 1 0 0 0;
+}
+
+/*User Accounts*/
+.user-accounts-root {
+    -fx-background-color: #0f172a;
+}
+
+.page-title {
+    -fx-text-fill: #f8fafc;
+}
+
+.page-subtitle {
+    -fx-text-fill: #94a3b8;
+}
+
+.primary-button-user {
+    -fx-background-color: #3b82f6;
+}
+
+.primary-button-user:hover {
+    -fx-background-color: #2563eb;
+}
+
+.account-tabs {
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.account-tabs .tab .tab-label {
+    -fx-text-fill: #94a3b8;
+}
+
+.account-tabs .tab:selected {
+    -fx-border-color: transparent transparent #60a5fa transparent;
+}
+
+.account-tabs .tab:selected .tab-label {
+    -fx-text-fill: #60a5fa;
+    -fx-font-weight: bold;
+}
+
+.content-card {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #334155;
+}
+
+.field-label {
+    -fx-text-fill: #cbd5e1;
+}
+
+.search-field-user,
+.filter-combo {
+    -fx-background-color: #0f172a;
+    -fx-border-color: #475569;
+    -fx-text-fill: #f1f5f9;
+}
+
+.search-field-user .text,
+.filter-combo .list-cell {
+    -fx-fill: #f1f5f9;
+    -fx-text-fill: #f1f5f9;
+}
+
+.search-field-user:focused,
+.filter-combo:focused {
+    -fx-border-color: #60a5fa;
+}
+
+.secondary-button {
+    -fx-background-color: #1e293b;
+    -fx-border-color: #475569;
+    -fx-text-fill: #e2e8f0;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #334155;
+}
+
+.accounts-table {
+    -fx-background-color: #1e293b;
+}
+
+.accounts-table .column-header-background {
+    -fx-background-color: #263449;
+}
+
+.accounts-table .column-header {
+    -fx-background-color: transparent;
+}
+
+.accounts-table .column-header .label {
+    -fx-text-fill: #94a3b8;
+}
+
+.accounts-table .table-row-cell {
+    -fx-background-color: #1e293b;
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.accounts-table .table-row-cell:hover {
+    -fx-background-color: #263449;
+}
+
+.accounts-table .table-row-cell:selected {
+    -fx-background-color: #1d3557;
+}
+
+.accounts-table .table-cell {
+    -fx-text-fill: #e2e8f0;
+}
+
+.record-count {
+    -fx-text-fill: #94a3b8;
+}
+
+.pagination-button {
+    -fx-background-color: #334155;
+    -fx-text-fill: #cbd5e1;
+}
+
+.pagination-button:hover {
+    -fx-background-color: #475569;
+}
+
+/* notification centre */
+.notif-tabs {
+    -fx-border-color: transparent transparent #334155 transparent;
+}
+
+.notif-tab {
+    -fx-text-fill: #94a3b8;
+}
+
+.notif-tab-active {
+    -fx-text-fill: #60a5fa;
+    -fx-border-color: transparent transparent #60a5fa transparent;
+}
+
+.unread-dot {
+    -fx-background-color: #60a5fa;
+}
+
+.theme-toggle { -fx-background-color: #263b59; -fx-text-fill: #e2e8f0; -fx-border-color: #496587; }
+.theme-toggle:hover { -fx-background-color: #36557c; }

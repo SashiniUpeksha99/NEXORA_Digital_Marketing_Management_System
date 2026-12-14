@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.chart.*?>
+<ScrollPane fitToWidth="true" hbarPolicy="NEVER" pannable="true" minHeight="0" styleClass="role-scroll" stylesheets="@../css/rolePages.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.ClientCreativeReviewsController">
+  <content><VBox spacing="14" styleClass="role-page" maxWidth="1.7976931348623157E308">
+    <padding><Insets top="18" right="20" bottom="22" left="20"/></padding>
+    <children><HBox alignment="CENTER_LEFT" spacing="10"><children>
+      <VBox spacing="4" HBox.hgrow="ALWAYS"><children>
+        <Label text="Review creative work" styleClass="page-title"/>
+        <Label text="Give feedback on content and design versions shared with you." styleClass="page-subtitle" wrapText="true"/>
+      </children></VBox><FlowPane hgap="8" vgap="8"><children><Button text="Review item" userData="ClientCreativeReview" onAction="#openPage" styleClass="primary-button-user" style="-fx-text-fill: white;"/></children></FlowPane>
+    </children></HBox><VBox spacing="12" styleClass="role-card"><padding><Insets top="16" right="16" bottom="16" left="16"/></padding><children><Label text="Records" styleClass="role-section-title"/><FlowPane hgap="12" vgap="8" styleClass="role-filter"><children>
+      <TextField promptText="Search records" prefWidth="250" styleClass="search-field-user"/>
+      <ComboBox promptText="All statuses" prefWidth="180" styleClass="filter-combo"/>
+      <DatePicker promptText="From date" prefWidth="150"/>
+    </children></FlowPane><TableView minHeight="180" prefHeight="280" styleClass="role-table" VBox.vgrow="ALWAYS">
+      <columns><TableColumn text="Item" minWidth="80" prefWidth="110"/><TableColumn text="Campaign" minWidth="80" prefWidth="135"/><TableColumn text="Version" minWidth="80" prefWidth="110"/><TableColumn text="Type" minWidth="80" prefWidth="110"/><TableColumn text="Status" minWidth="80" prefWidth="110"/><TableColumn text="Action" minWidth="80" prefWidth="110"/></columns>
+      <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+      <placeholder><Label text="No creative work awaiting review."/></placeholder>
+    </TableView><Label text="0 records" styleClass="role-muted"/></children></VBox></children>
+  </VBox></content>
+</ScrollPane>

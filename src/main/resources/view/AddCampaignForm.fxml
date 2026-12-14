@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddCampaignFormController">
+    <children>
+          <VBox spacing="12" styleClass="page-header">
+              <children>
+                  <HBox alignment="CENTER_LEFT" spacing="12">
+                      <children>
+                          <VBox spacing="4" HBox.hgrow="ALWAYS">
+                              <children>
+                                  <Label styleClass="page-title" text="Add Campaign" />
+                                  <Label styleClass="page-subtitle" text=" Create a new record. Fields marked * are required" wrapText="true" />
+                              </children>
+                          </VBox>
+                      </children>
+                  </HBox>
+                      <TabPane fx:id="tabForm" maxHeight="1.7976931348623157E308" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+                          <tabs>
+
+                              <!-- ================= TAB 1 : GENERAL ================= -->
+                              <Tab fx:id="tabGeneral" text="General">
+                                  <content>
+                                      <VBox maxHeight="1.7976931348623157E308" spacing="16" styleClass="content-card">
+                                          <children>
+                                              <GridPane hgap="24" maxWidth="1.7976931348623157E308" vgap="20.0">
+                                                  <columnConstraints>
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                  </columnConstraints>
+                                                  <rowConstraints>
+                                    <RowConstraints minHeight="10.0" prefHeight="73.0" />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                  </rowConstraints>
+                                                  <children>
+
+                                                      <!-- Row 0 -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.rowIndex="1">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Approved Quotation *" />
+                                                              <ComboBox fx:id="cmbApprovedQuotation" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="QUO-0264" styleClass="filter-combo-add-user">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                          </children>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Client" />
+                                                              <TextField fx:id="txtClient" editable="false" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Auto filled from quotation" styleClass="user-add-field">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextField>
+                                                          </children>
+                                                      </VBox>
+
+                                                      <!-- Row 1 -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Campaign Name *" />
+                                                              <TextField fx:id="txtCampaignName" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Aura Festive Launch" styleClass="user-add-field">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextField>
+                                                          </children>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Campaign Type *" />
+                                                              <ComboBox fx:id="cmbCampaignType" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Social Media Marketing" styleClass="filter-combo-add-user">
+                                                                  <items>
+                                                                      <FXCollections fx:factory="observableArrayList">
+                                                                          <String fx:value="Social Media Marketing" />
+                                                                          <String fx:value="Content Creation" />
+                                                                          <String fx:value="Graphic Design" />
+                                                                      </FXCollections>
+                                                                  </items>
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                          </children>
+                                                      </VBox>
+
+                                                      <!-- Row 2 -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Campaign Manager *" />
+                                                              <ComboBox fx:id="cmbCampaignManager" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Ishara Senanayake" styleClass="filter-combo-add-user">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                          </children>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Allocated Budget (LKR) - From Quotation" />
+                                                              <TextField fx:id="txtAllocatedBudget" editable="false" focusTraversable="false" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Advertising allocation of the quotation" styleClass="user-add-field">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextField>
+                                                          </children>
+                                                      </VBox>
+
+                                                      <!-- Row 3 -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Start Date *" />
+                                                              <DatePicker fx:id="dtpStartDate" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="01 Sep 2026" styleClass="date-field">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </DatePicker>
+                                                          </children>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="4">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="End Date *" />
+                                                              <DatePicker fx:id="dtpEndDate" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="30 Sep 2026" styleClass="date-field">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </DatePicker>
+                                                          </children>
+                                                      </VBox>
+
+                                                      <!-- Row 4 : platforms -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="9" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="5">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Platforms *" />
+                                                              <HBox alignment="CENTER_LEFT" spacing="24">
+                                                                  <children>
+                                                                      <CheckBox fx:id="chkInstagram" mnemonicParsing="false" text="Instagram">
+                                                                          <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                                      </CheckBox>
+                                                                      <CheckBox fx:id="chkFacebook" mnemonicParsing="false" text="Facebook">
+                                                                          <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                                      </CheckBox>
+                                                                      <CheckBox fx:id="chkTikTok" mnemonicParsing="false" text="TikTok">
+                                                                          <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                                      </CheckBox>
+                                                                      <CheckBox fx:id="chkLinkedIn" mnemonicParsing="false" text="LinkedIn">
+                                                                          <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                                      </CheckBox>
+                                                                      <CheckBox fx:id="chkYouTube" mnemonicParsing="false" text="YouTube">
+                                                                          <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                                      </CheckBox>
+                                                                  </children>
+                                             <cursor>
+                                                <Cursor fx:constant="DEFAULT" />
+                                             </cursor>
+                                                              </HBox>
+                                                          </children>
+                                                      </VBox>
+
+                                                      <!-- Row 5 -->
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="6">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Objective *" />
+                                                              <TextArea fx:id="txaObjective" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="100.0" prefRowCount="2" promptText="Generate qualified purchases" styleClass="user-add-textarea" wrapText="true">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextArea>
+                                                          </children>
+                                                      </VBox>
+                                    <VBox maxWidth="1.7976931348623157E308" spacing="7">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Campaign ID" />
+                                          <TextField fx:id="txtCampaignId1" disable="true" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="CAM-024 (generated)" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+                                                  </children>
+                                              </GridPane>
+                                          </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" top="10.0" />
+                           </padding>
+                                      </VBox>
+                                  </content>
+                              </Tab>
+
+                              <!-- ================= TAB 2 : ADDITIONAL DETAILS ================= -->
+                              <Tab fx:id="tabDetails" text="Additional Details">
+                                  <content>
+                                      <VBox maxHeight="1.7976931348623157E308" spacing="0" styleClass="content-card">
+                                          <children>
+                                              <GridPane hgap="24" maxWidth="1.7976931348623157E308" vgap="20.0">
+                                                  <columnConstraints>
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                      <ColumnConstraints hgrow="ALWAYS" percentWidth="50.0" />
+                                                  </columnConstraints>
+                                                  <rowConstraints>
+                                                      <RowConstraints />
+                                    <RowConstraints minHeight="10.0" prefHeight="73.0" />
+                                                      <RowConstraints />
+                                                      <RowConstraints />
+                                                  </rowConstraints>
+                                                  <children>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="0">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Status *" />
+                                                              <ComboBox fx:id="cmbStatus" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Planned" styleClass="filter-combo-add-user">
+                                                                  <items>
+                                                                      <FXCollections fx:factory="observableArrayList">
+                                                                          <String fx:value="Draft" />
+                                                                          <String fx:value="Planned" />
+                                                                          <String fx:value="Active" />
+                                                                          <String fx:value="Paused" />
+                                                                          <String fx:value="Completed" />
+                                                                          <String fx:value="Cancelled" />
+                                                                      </FXCollections>
+                                                                  </items>
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                          </children>
+                                                      </VBox>
+                                                      <VBox maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnIndex="1">
+                                                          <children>
+                                                              <Label styleClass="field-label-add-user" text="Description" />
+                                                              <TextField fx:id="txtDescription" maxWidth="1.7976931348623157E308" prefHeight="38.0" promptText="Launch the new Aura home collection" styleClass="user-add-field">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextField>
+                                                          </children>
+                                                      </VBox>
+                                    <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="7" GridPane.columnSpan="2" GridPane.hgrow="ALWAYS" GridPane.rowIndex="1" GridPane.vgrow="ALWAYS">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Target Audience" />
+                                          <TextArea fx:id="txaTargetAudience1" maxHeight="-Infinity" maxWidth="1.7976931348623157E308" prefHeight="100.0" prefRowCount="2" promptText="Sri Lanka, ages 24-40, home and lifestyle" styleClass="user-add-textarea" wrapText="true" VBox.vgrow="ALWAYS">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </TextArea>
+                                       </children>
+                                    </VBox>
+                                                  </children>
+                                              </GridPane>
+
+                                                    <!-- Team members -->
+                                              <VBox maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" spacing="10" VBox.vgrow="ALWAYS">
+                                                  <children>
+                                                      <Label styleClass="field-label-add-user" text="Team Members" />
+                                                      <HBox alignment="CENTER_LEFT" spacing="12">
+                                                          <children>
+                                                              <ComboBox fx:id="cmbTeamMember" maxWidth="-Infinity" prefHeight="39.0" prefWidth="235.0" promptText="Select Employee" styleClass="filter-combo-add-user" HBox.hgrow="ALWAYS">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                              <ComboBox fx:id="cmbMemberRole" maxWidth="-Infinity" prefHeight="38.0" prefWidth="235.0" promptText="Role" styleClass="filter-combo-add-user" HBox.hgrow="ALWAYS">
+                                                                  <items>
+                                                                      <FXCollections fx:factory="observableArrayList">
+                                                                          <String fx:value="Content Writer" />
+                                                                          <String fx:value="Graphic Designer" />
+                                                                          <String fx:value="Video Editor" />
+                                                                          <String fx:value="Ads Specialist" />
+                                                                          <String fx:value="Account Executive" />
+                                                                      </FXCollections>
+                                                                  </items>
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </ComboBox>
+                                                              <Button fx:id="btnAddMember" maxWidth="-Infinity" mnemonicParsing="false" onAction="#addMemberOnAction" prefHeight="38.0" prefWidth="120.0" styleClass="secondary-button" text="+ Add">
+                                                                  <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                                              </Button>
+                                                          </children>
+                                                      </HBox>
+                                                      <TableView fx:id="tblTeam" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" minHeight="130.0" prefHeight="150.0" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                                                          <columns>
+                                                              <TableColumn fx:id="colMemberName" prefWidth="165.0" text="Employee" />
+                                                              <TableColumn fx:id="colMemberRole" prefWidth="279.0" text="Role" />
+                                                              <TableColumn fx:id="colMemberAction" maxWidth="276.0" minWidth="100.0" prefWidth="271.0" text="Action" />
+                                                          </columns>
+                                                          <columnResizePolicy>
+                                                              <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                                          </columnResizePolicy>
+                                                          <placeholder>
+                                                              <Label text="No team members added." />
+                                                          </placeholder>
+                                                      </TableView>
+                                                  </children>
+                                 <VBox.margin>
+                                    <Insets top="20.0" />
+                                 </VBox.margin>
+                                              </VBox>
+                                          </children>
+                           <padding>
+                              <Insets left="10.0" right="10.0" top="10.0" />
+                           </padding>
+                                      </VBox>
+                                  </content>
+                              </Tab>
+                          </tabs>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+                      </TabPane>
+
+                      <!-- ================= ACTIONS ================= -->
+                      <HBox alignment="CENTER_LEFT" spacing="12" styleClass="form-actions">
+                          <children>
+                              <Button fx:id="btnCancel" maxWidth="-Infinity" onAction="#cancelOnAction" prefWidth="120.0" styleClass="secondary-button" text="Cancel">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                              <Label maxWidth="1.7976931348623157E308" styleClass="form-note" text="Changes are validated before saving." HBox.hgrow="ALWAYS" />
+                              <Button fx:id="btnSave" maxWidth="-Infinity" onAction="#saveOnAction" prefWidth="129.0" styleClass="primary-button-user" text="Save">
+                     <cursor>
+                        <Cursor fx:constant="HAND" />
+                     </cursor>
+                  </Button>
+                          </children>
+               <VBox.margin>
+                  <Insets bottom="10.0" />
+               </VBox.margin>
+                      </HBox>
+              </children>
+          </VBox>
+    </children>
+</StackPane>

@@ -1,0 +1,926 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="Infinity" maxWidth="Infinity" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.SettingsContainerController">
+
+    <BorderPane maxHeight="Infinity" maxWidth="Infinity">
+        <top>
+            <VBox spacing="12" styleClass="page-header">
+                <HBox alignment="CENTER_LEFT" spacing="12">
+                    <VBox spacing="4" HBox.hgrow="ALWAYS">
+                        <Label styleClass="page-title" text="Settings" />
+                        <Label styleClass="page-subtitle" text="Configure the agency profile, integrations, language and backups." wrapText="true" />
+                    </VBox>
+                </HBox>
+            </VBox>
+        </top>
+
+        <center>
+            <TabPane fx:id="tabSettings" maxHeight="Infinity" maxWidth="Infinity" minHeight="0" minWidth="0" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE">
+
+                <tabs>
+
+                    <Tab text="Company">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+
+                                <content>
+                                    <VBox fillWidth="true" maxHeight="Infinity" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxHeight="Infinity" maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Agency Name" />
+                                                    <TextField fx:id="txtAgencyName" promptText="NEXORA" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Agency Logo" />
+                                                    <TextField fx:id="txtAgencyLogo" promptText="nexora-logo.svg" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Email" />
+                                                    <TextField fx:id="txtEmail" promptText="hello@nexora.example" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Phone" />
+                                                    <TextField fx:id="txtPhone" promptText="011 555 0100" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Website" />
+                                                    <TextField fx:id="txtWebsite" promptText="nexora.example" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Address" />
+                                                    <TextField fx:id="txtAddress" promptText="Colombo, Sri Lanka" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                                                    <Label styleClass="field-label-add-user" text="Currency" />
+                                                    <ComboBox fx:id="cmbCurrency" maxWidth="Infinity" promptText="LKR" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="LKR" />
+                                                                <String fx:value="USD" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                                                    <Label styleClass="field-label-add-user" text="Timezone" />
+                                                    <ComboBox fx:id="cmbTimezone" maxWidth="Infinity" promptText="Asia/Colombo" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Asia/Colombo" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="4">
+                                                    <Label styleClass="field-label-add-user" text="Date Format" />
+                                                    <ComboBox fx:id="cmbDateFormat" maxWidth="Infinity" promptText="dd MMM yyyy" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="dd MMM yyyy" />
+                                                                <String fx:value="yyyy-MM-dd" />
+                                                            </FXCollections>
+                                                        </items>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel" onAction="#cancelOnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave" onAction="#saveOnAction" styleClass="primary-button-user" text="Save Settings" />
+                                                <VBox.margin>
+                                                    <Insets bottom="20.0" />
+                                                </VBox.margin>
+                                            </HBox>
+
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Notifications">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="20.0" maxWidth="Infinity">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Deadline Reminders" />
+                                                    <ComboBox fx:id="cmbDeadlineReminders" maxWidth="Infinity" promptText="3 days before / due date" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="1 day before" />
+                                                                <String fx:value="3 days before / due date" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                       <GridPane.margin>
+                                          <Insets bottom="10.0" />
+                                       </GridPane.margin>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Approval Alerts" />
+                                                    <ComboBox fx:id="cmbApprovalAlerts" maxWidth="Infinity" promptText="Enabled" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Enabled" />
+                                                                <String fx:value="Disabled" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                       <GridPane.margin>
+                                          <Insets bottom="10.0" />
+                                       </GridPane.margin>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Payment Reminders" />
+                                                    <ComboBox fx:id="cmbPaymentReminders" maxWidth="Infinity" promptText="7 days / due date / 3 days overdue" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="7 days / due date / 3 days overdue" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                       <GridPane.margin>
+                                          <Insets bottom="10.0" />
+                                       </GridPane.margin>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Quiet Hours" />
+                                                    <ComboBox fx:id="cmbQuietHours" maxWidth="Infinity" promptText="20:00-08:00" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Off" />
+                                                                <String fx:value="20:00-08:00" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                       <GridPane.margin>
+                                          <Insets bottom="10.0" />
+                                       </GridPane.margin>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="In-App Delivery" />
+                                                    <ComboBox fx:id="cmbInAppDelivery" maxWidth="Infinity" promptText="Enabled" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Enabled" />
+                                                                <String fx:value="Disabled" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                       <GridPane.margin>
+                                          <Insets bottom="10.0" />
+                                       </GridPane.margin>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Email Channel" />
+                                                    <ComboBox fx:id="cmbEmailChannel" maxWidth="Infinity" promptText="Enabled" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Enabled" />
+                                                                <String fx:value="Disabled" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                                                    <Label styleClass="field-label-add-user" text="SMS Channel" />
+                                                    <ComboBox fx:id="cmbSmsChannel" maxWidth="Infinity" promptText="Optional Provider Configured" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Disabled" />
+                                                                <String fx:value="Optional provider configured" />
+                                                            </FXCollections>
+                                                        </items>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel2" onAction="#cancel2OnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave2" onAction="#save2OnAction" styleClass="primary-button-user" text="Save Settings" />
+                                                <VBox.margin>
+                                                    <Insets bottom="20.0" />
+                                                </VBox.margin>
+                                            </HBox>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Email">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Sender Name" />
+                                                    <TextField fx:id="txtSenderName" promptText="NEXORA Billing" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="From Address" />
+                                                    <TextField fx:id="txtFromAddress" promptText="billing@nexora.example" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="SMTP Host" />
+                                                    <TextField fx:id="txtSmtpHost" promptText="Configured by administrator" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Port / Encryption" />
+                                                    <TextField fx:id="txtPortEncryption" promptText="587 / STARTTLS" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Username" />
+                                                    <TextField fx:id="txtUsername" promptText="billing@nexora.example" styleClass="user-add-field" />
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Password" />
+                                                    <PasswordField fx:id="pwdPassword" promptText="************" styleClass="user-add-field" />
+                                                </VBox>
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel3" onAction="#cancel3OnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave3" onAction="#save3OnAction" styleClass="primary-button-user" text="Save Settings" />
+                                                <VBox.margin>
+                                                    <Insets bottom="20.0" />
+                                                </VBox.margin>
+                                            </HBox>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="SMS">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Provider" />
+                                                    <ComboBox fx:id="cmbProvider" maxWidth="Infinity" promptText="Selected SMS provider" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Selected SMS provider" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Sender ID" />
+                                                    <TextField fx:id="txtSenderId" promptText="NEXORA" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="API Key" />
+                                                    <PasswordField fx:id="pwdApiKey" promptText="************" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></PasswordField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Enabled Events" />
+                                                    <TextField fx:id="txtEnabledEvents" promptText="Payment due / task deadline / campaign ending" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Recipient Policy" />
+                                                    <TextField fx:id="txtRecipientPolicy" promptText="Verified phone numbers and opted-in recipients" styleClass="user-add-field" />
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Delivery Status" />
+                                                    <TextField fx:id="txtDeliveryStatus" disable="true" promptText="Configured - test required" styleClass="user-add-field" />
+                                                </VBox>
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel4" onAction="#cancel4OnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+      
+                                              <Button fx:id="btnSendTestSms" onAction="#sendTestSmsOnAction" styleClass="secondary-button" text="Send Test SMS" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave4" onAction="#save4OnAction" styleClass="primary-button-user" text="Save Configuration" />
+                                    <VBox.margin>
+                                       <Insets bottom="20.0" />
+                                    </VBox.margin>
+                                            </HBox>
+                                        </VBox>
+                                        <padding>
+                                            <Insets bottom="10.0" />
+                                        </padding>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Social">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <VBox spacing="0">
+                                                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="list-row">
+                                                    <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                        <Label styleClass="list-row-title" text="Instagram / Facebook" wrapText="true" />
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding>
+                                                    </VBox>
+                                                    <Label styleClass="badge,badge-success" text="Connected">
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding></Label>
+                                       <padding>
+                                          <Insets bottom="10.0" />
+                                       </padding>
+                                                </HBox>
+
+                                                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="list-row">
+                                                    <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                        <Label styleClass="list-row-title" text="TikTok" wrapText="true" />
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding>
+                                                    </VBox>
+                                                    <Label styleClass="badge,badge-warning" text="Authorization required">
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding></Label>
+                                       <padding>
+                                          <Insets bottom="10.0" />
+                                       </padding>
+                                                </HBox>
+
+                                                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="list-row">
+                                                    <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                        <Label styleClass="list-row-title" text="LinkedIn" wrapText="true" />
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding>
+                                                    </VBox>
+                                                    <Label styleClass="badge,badge-success" text="Connected">
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding></Label>
+                                       <padding>
+                                          <Insets bottom="10.0" />
+                                       </padding>
+                                                </HBox>
+
+                                                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="list-row">
+                                                    <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                        <Label styleClass="list-row-title" text="YouTube" wrapText="true" />
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding>
+                                                    </VBox>
+                                                    <Label styleClass="badge,badge-success" text="Connected">
+                                          <padding>
+                                             <Insets bottom="10.0" />
+                                          </padding></Label>
+                                       <padding>
+                                          <Insets bottom="10.0" />
+                                       </padding>
+                                                </HBox>
+
+                                                <HBox alignment="CENTER_LEFT" spacing="10" styleClass="list-row">
+                                                    <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                        <Label styleClass="list-row-title" text="X / Twitter" wrapText="true" />
+                                                    </VBox>
+                                                    <Label styleClass="badge,badge-danger" text="Not configured" />
+                                       <padding>
+                                          <Insets bottom="10.0" />
+                                       </padding>
+                                                </HBox>
+                                            </VBox>
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Publishing Mode" />
+                                                    <TextField fx:id="txtPublishingMode" promptText="API where supported; external publication record otherwise" styleClass="user-add-field" />
+                                                </VBox>
+                                                <rowConstraints>
+                                                    <RowConstraints />
+                                                </rowConstraints>
+                                            </GridPane>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Cloud">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Database Location" />
+                                                    <ComboBox fx:id="cmbDatabaseLocation" maxWidth="Infinity" promptText="Cloud MySQL" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Local MySQL" />
+                                                                <String fx:value="Cloud MySQL" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Host" />
+                                                    <TextField fx:id="txtHost" promptText="Configured secure host" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Port" />
+                                                    <TextField fx:id="txtPort" promptText="3306" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Database" />
+                                                    <TextField fx:id="txtDatabase" promptText="nexora" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Application Account" />
+                                                    <TextField fx:id="txtApplicationAccount" promptText="nexora_app" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Password" />
+                                                    <PasswordField fx:id="pwdPassword2" promptText="************" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></PasswordField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3">
+                                                    <Label styleClass="field-label-add-user" text="Connection Security" />
+                                                    <TextField fx:id="txtConnectionSecurity" promptText="TLS enabled" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3">
+                                                    <Label styleClass="field-label-add-user" text="Last Connection Test" />
+                                                    <TextField fx:id="txtLastConnectionTest" disable="true" promptText="Successful" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel5" onAction="#cancel5OnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave5" onAction="#save5OnAction" styleClass="primary-button-user" text="Save Settings" />
+                                                <VBox.margin>
+                                                    <Insets bottom="20.0" />
+                                                </VBox.margin>
+                                            </HBox>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Language">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="14" styleClass="content-card,form-card" VBox.vgrow="ALWAYS">
+
+                                            <GridPane hgap="24" maxWidth="Infinity" vgap="14">
+                                                <columnConstraints>
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                                </columnConstraints>
+                                                <rowConstraints>
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                    <RowConstraints vgrow="NEVER" />
+                                                </rowConstraints>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Interface Language" />
+                                                    <ComboBox fx:id="cmbInterfaceLanguage" maxWidth="Infinity" promptText="English" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="English" />
+                                                                <String fx:value="Sinhala" />
+                                                                <String fx:value="Tamil" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                                    <Label styleClass="field-label-add-user" text="Available Languages" />
+                                                    <TextField fx:id="txtAvailableLanguages" promptText="English / Sinhala / Tamil" styleClass="user-add-field">
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin></TextField>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Date Format" />
+                                                    <ComboBox fx:id="cmbDateFormat2" maxWidth="Infinity" promptText="dd MMM yyyy" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="dd MMM yyyy" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                                    <Label styleClass="field-label-add-user" text="Number Format" />
+                                                    <ComboBox fx:id="cmbNumberFormat" maxWidth="Infinity" promptText="1,234.56" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="1,234.56" />
+                                                            </FXCollections>
+                                                        </items>
+                                          <VBox.margin>
+                                             <Insets bottom="10.0" />
+                                          </VBox.margin>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Default Start Page" />
+                                                    <ComboBox fx:id="cmbDefaultStartPage" maxWidth="Infinity" promptText="Dashboard" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Dashboard" />
+                                                            </FXCollections>
+                                                        </items>
+                                                    </ComboBox>
+                                                </VBox>
+
+                                                <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                                    <Label styleClass="field-label-add-user" text="Theme" />
+                                                    <ComboBox fx:id="cmbTheme" maxWidth="Infinity" promptText="Navy / Blue - Light workspace" styleClass="filter-combo-add-user">
+                                                        <items>
+                                                            <FXCollections fx:factory="observableArrayList">
+                                                                <String fx:value="Navy / Blue - Light workspace" />
+                                                                <String fx:value="Navy / Blue - Dark workspace" />
+                                                            </FXCollections>
+                                                        </items>
+                                                    </ComboBox>
+                                                </VBox>
+                                            </GridPane>
+
+                                            <Region VBox.vgrow="ALWAYS" />
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <Button fx:id="btnCancel6" onAction="#cancel6OnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+                                                <Region HBox.hgrow="ALWAYS" />
+                                                <Button fx:id="btnSave6" onAction="#save6OnAction" styleClass="primary-button-user" text="Save Settings" />
+                                                <VBox.margin>
+                                                    <Insets bottom="20.0" />
+                                                </VBox.margin>
+                                            </HBox>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                    <Tab text="Backup">
+                        <content>
+                            <ScrollPane fitToHeight="true" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll" vbarPolicy="AS_NEEDED">
+                                <content>
+                                    <VBox fillWidth="true" maxWidth="Infinity" minWidth="0" spacing="16" styleClass="tab-body">
+
+                                        <VBox maxWidth="Infinity" spacing="12" VBox.vgrow="ALWAYS">
+
+                                            <HBox alignment="CENTER_LEFT" spacing="10">
+                                                <VBox spacing="2" HBox.hgrow="ALWAYS">
+                                                    <Label styleClass="field-label-add-user" text="Recent Backups" wrapText="true" />
+                                       <HBox.margin>
+                                          <Insets bottom="10.0" />
+                                       </HBox.margin>
+                                                </VBox>
+                                            </HBox>
+
+                                            <TableView fx:id="tblBackups" maxHeight="Infinity" minHeight="170" prefHeight="170" VBox.vgrow="ALWAYS">
+                                                <columns>
+                                                    <TableColumn fx:id="colBackupsB" text="Backup" />
+                                                    <TableColumn fx:id="colBackupsC" text="Created" />
+                                                    <TableColumn fx:id="colBackupsS" text="Size" />
+                                                    <TableColumn fx:id="colBackupsR" text="Result" />
+                                                    <TableColumn fx:id="colBackupsActions" prefWidth="200" text="Actions" />
+                                                </columns>
+
+                                                <columnResizePolicy>
+                                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                                </columnResizePolicy>
+
+                                                <placeholder>
+                                                    <Label text="No records found." />
+                                                </placeholder>
+                                            </TableView>
+
+                                            <HBox spacing="10" />
+                                 <HBox alignment="CENTER_LEFT" spacing="10">
+                                    <children>
+                                       <Button fx:id="btnCancel1" onAction="#cancelOnAction" prefWidth="130.0" styleClass="secondary-button" text="Cancel" />
+      
+                                                  <Label styleClass="panel-subtitle" text="Restoration requires an administrator and a pre-restore safety backup." wrapText="true" />
+                                       <Region HBox.hgrow="ALWAYS" />
+                                                   <Button fx:id="btnCreateBackup" onAction="#createBackupOnAction" styleClass="secondary-button" text="Create Backup" />
+   
+                                                   <Button fx:id="btnRestoreSelected" onAction="#restoreSelectedOnAction" styleClass="secondary-button" text="Restore Selected" />
+                                    </children>
+                                    <padding>
+                                       <Insets bottom="20.0" />
+                                    </padding>
+                                 </HBox>
+                                 <styleClass>
+                                    <String fx:value="content-card" />
+                                    <String fx:value="form-card" />
+                                 </styleClass>
+                                        </VBox>
+                                    </VBox>
+                                </content>
+                                <padding>
+                                    <Insets bottom="10.0" left="10.0" right="10.0" top="20.0" />
+                                </padding>
+                            </ScrollPane>
+                        </content>
+                    </Tab>
+
+                </tabs>
+
+                <cursor>
+                    <Cursor fx:constant="HAND" />
+                </cursor>
+            <BorderPane.margin>
+               <Insets left="10.0" />
+            </BorderPane.margin>
+
+            </TabPane>
+        </center>
+
+    </BorderPane>
+</StackPane>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.LogInController">
+   <left>
+      <StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="630.0" prefWidth="449.0" BorderPane.alignment="CENTER">
+         <children>
+            <VBox prefHeight="600.0" prefWidth="442.0" styleClass="login-container">
+               <children>
+                  <Region prefHeight="95.0" prefWidth="400.0" />
+                  <ImageView fitHeight="308.0" fitWidth="407.0" styleClass="login-brand-logo">
+                     <image>
+                        <Image url="@../images/NEXORA_Logo_White.png" />
+                     </image>
+                     <VBox.margin>
+                        <Insets left="20.0" />
+                     </VBox.margin>
+                  </ImageView>
+               </children>
+            </VBox>
+         </children>
+      </StackPane>
+   </left>
+   <center>
+      <VBox fx:id="formContainer" alignment="CENTER_LEFT" prefHeight="600.0" prefWidth="553.0" spacing="17" styleClass="login-form-panel" BorderPane.alignment="CENTER">
+         <BorderPane.margin>
+            <Insets />
+         </BorderPane.margin>
+         <padding>
+            <Insets left="70.0" right="70.0" />
+         </padding>
+      </VBox>
+   </center>
+</BorderPane>

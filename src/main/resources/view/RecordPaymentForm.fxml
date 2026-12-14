@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="606.0" prefWidth="1511.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.RecordPaymentFormController">
+  <children>
+    <VBox spacing="12" styleClass="page-header">
+      <padding><Insets bottom="18" left="20" right="20" top="18" /></padding>
+      <children>
+        <VBox spacing="4"><children><Label styleClass="page-title" text="Record payment" /><Label styleClass="page-subtitle" text="Invoices / Record a payment against an invoice" wrapText="true" /></children></VBox>
+        <TabPane fx:id="tabForm" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS"><tabs><Tab text="Payment details">
+                     <content>
+                        <VBox maxHeight="1.7976931348623157E308" prefHeight="405.0" prefWidth="1471.0" spacing="16" styleClass="content-card">
+                           <padding>
+                              <Insets bottom="18" left="18" right="18" top="18" />
+                           </padding>
+                           <children>
+                              <GridPane hgap="24" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" vgap="16">
+                                 <columnConstraints>
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                    <ColumnConstraints hgrow="ALWAYS" percentWidth="50" />
+                                 </columnConstraints>
+                                 <children>
+                                    <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Invoice *" />
+                                          <ComboBox fx:id="cmbInvoice" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select invoice" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Payment amount *" />
+                                          <TextField fx:id="txtPaymentAmount" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter payment amount" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Payment type *" />
+                                          <ComboBox fx:id="cmbPaymentType" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select payment type" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Payment method *" />
+                                          <ComboBox fx:id="cmbPaymentMethod" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select payment method" styleClass="filter-combo-add-user" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Payment date *" />
+                                          <DatePicker fx:id="dtpPaymentDate" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select date" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Reference *" />
+                                          <TextField fx:id="txtReference" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter reference" styleClass="user-add-field" />
+                                       </children>
+                                    </VBox>
+            <VBox spacing="7" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="3">
+                                       <children>
+                                          <Label styleClass="field-label-add-user" text="Notes" />
+                                          <TextArea fx:id="txaNotes" maxWidth="1.7976931348623157E308" prefRowCount="2" promptText="Enter notes" styleClass="user-add-field" wrapText="true" />
+                                       </children>
+                                    </VBox>
+                                 </children>
+                                 <rowConstraints>
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                    <RowConstraints />
+                                 </rowConstraints>
+                              </GridPane>
+                              <Region maxHeight="1.7976931348623157E308" prefHeight="26.0" prefWidth="1435.0" VBox.vgrow="ALWAYS" />
+                          <HBox alignment="CENTER_LEFT" spacing="12">
+                                 <children>
+                                    <Button fx:id="btnCancel" onAction="#cancelOnAction" styleClass="secondary-button" text="Cancel" />
+                                    <Label styleClass="page-subtitle" text="Changes are validated before saving." />
+                                    <Region HBox.hgrow="ALWAYS" />
+                                    <Button fx:id="btnSave" onAction="#saveOnAction" style="-fx-text-fill: white; -fx-min-width: 100;" styleClass="primary-button-user" text="Record payment" />
+                                 </children>
+                                 <VBox.margin>
+                                    <Insets bottom="10.0" />
+                                 </VBox.margin>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </content></Tab></tabs></TabPane>
+      </children>
+         <StackPane.margin>
+            <Insets bottom="20.0" />
+         </StackPane.margin>
+    </VBox>
+  </children>
+</StackPane>

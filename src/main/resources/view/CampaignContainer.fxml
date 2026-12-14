@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.String?>
+<?import javafx.collections.FXCollections?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import org.kordamp.ikonli.javafx.FontIcon?>
+
+<StackPane alignment="TOP_LEFT" maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="557.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.CampaignContainerController">
+   <children>
+      <VBox spacing="12" styleClass="page-header">
+         <children>
+            <HBox alignment="CENTER_LEFT" spacing="12">
+               <children>
+                  <VBox spacing="4" HBox.hgrow="ALWAYS">
+                     <children>
+                        <Label styleClass="page-title" text="Campaigns" />
+                        <Label styleClass="page-subtitle" text="Search, review and maintain quotations with a traceable history." wrapText="true" />
+                     </children>
+                  </VBox>
+               </children>
+            </HBox>
+            <TabPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="200.0" prefWidth="200.0" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS">
+               <tabs>
+                  <Tab text="Campaigns">
+                     <content>
+                        <StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" prefHeight="440.0" prefWidth="1000.0" styleClass="content-card">
+                           <children>
+                              <VBox prefHeight="200.0" prefWidth="100.0">
+                                 <children>
+                                    <HBox alignment="CENTER_RIGHT" spacing="10">
+                                       <children>
+                                          <Button fx:id="btnAdd" onAction="#addOnAction" styleClass="primary-button-user" text="+ Add Campaign">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                    <HBox alignment="BOTTOM_LEFT" spacing="16" styleClass="filter-row">
+                                       <children>
+                                          <VBox spacing="7" HBox.hgrow="ALWAYS">
+                                             <children>
+                                                <Label styleClass="field-label" text="Search Campaigns" />
+                                                <TextField fx:id="txtSearch" maxWidth="1.7976931348623157E308" promptText="Search by ID, name or reference" styleClass="search-field-user">
+                                                   <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                </TextField>
+                                             </children>
+                                          </VBox>
+                                          <VBox spacing="7" HBox.hgrow="ALWAYS">
+                                             <children>
+                                                <Label styleClass="field-label" text="Status" />
+                                                <ComboBox fx:id="cmbStatus" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Statuses" styleClass="filter-combo">
+                                                   <items>
+                                                      <FXCollections fx:factory="observableArrayList">
+                                                         <String fx:value="All statuses" />
+                                                         <String fx:value="Draft" />
+                                                         <String fx:value="Sent" />
+                                                         <String fx:value="Approved" />
+                                                         <String fx:value="Rejected" />
+                                                         <String fx:value="Expired" />
+                                                         <String fx:value="Cancelled" />
+                                                      </FXCollections>
+                                                   </items>
+                                                   <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                </ComboBox>
+                                             </children>
+                                          </VBox>
+                                          <VBox spacing="7" HBox.hgrow="ALWAYS">
+                                             <children>
+                                                <Label styleClass="field-label" text="Date / Category" />
+                                                <ComboBox fx:id="cmbDateCategory" maxWidth="1.7976931348623157E308" prefWidth="180" promptText="All Records" styleClass="filter-combo">
+                                                   <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                </ComboBox>
+                                             </children>
+                                          </VBox>
+                                          <VBox spacing="7">
+                                             <children>
+                                                <Label styleClass="field-label" text=" " />
+                                                <Button fx:id="btnFilters" onAction="#filtersOnAction" styleClass="secondary-button" text="Filters">
+                                                   <graphic>
+                                                      <FontIcon iconLiteral="fas-filter" iconSize="14" />
+                                                   </graphic>
+                                                   <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                </Button>
+                                             </children>
+                                          </VBox>
+                                          <VBox spacing="7">
+                                             <children>
+                                                <Label styleClass="field-label" text=" " />
+                                                <Button fx:id="btnExport" onAction="#exportOnAction" styleClass="secondary-button" text="Export">
+                                                   <graphic>
+                                                      <FontIcon iconLiteral="fas-file-export" iconSize="14" />
+                                                   </graphic>
+                                                   <cursor>
+                                                      <Cursor fx:constant="HAND" />
+                                                   </cursor>
+                                                </Button>
+                                             </children>
+                                          </VBox>
+                                       </children>
+                                    </HBox>
+                                    <TableView fx:id="tblCampaigns" maxHeight="1.7976931348623157E308" minHeight="260" prefHeight="260" styleClass="accounts-table" VBox.vgrow="ALWAYS">
+                                       <columns>
+                                          <TableColumn fx:id="colCampaignsId" text="ID" />
+                                          <TableColumn fx:id="colCampaignsCampaign" prefWidth="113.0" text="Campaign" />
+                                          <TableColumn fx:id="colCampaignsClient" prefWidth="117.0" text="Client" />
+                                          <TableColumn fx:id="colCampaignsManager" prefWidth="108.0" text="Manager" />
+                                          <TableColumn fx:id="colCampaignsEnddate" prefWidth="132.0" text="End Date" />
+                                          <TableColumn fx:id="colCampaignsStatus" prefWidth="128.0" text="Status" />
+                                          <TableColumn fx:id="colCampaignsActions" prefWidth="124.0" text="Actions" />
+                                       </columns>
+                                       <columnResizePolicy>
+                                          <TableView fx:constant="CONSTRAINED_RESIZE_POLICY" />
+                                       </columnResizePolicy>
+                                       <placeholder>
+                                          <Label text="No campaigns found." />
+                                       </placeholder>
+                                    </TableView>
+                                    <HBox alignment="CENTER_RIGHT" spacing="8" styleClass="table-footer">
+                                       <children>
+                                          <Label fx:id="lblRecordCount" maxWidth="1.7976931348623157E308" styleClass="record-count" text="3 records | Page 1 of 1" HBox.hgrow="ALWAYS" />
+                                          <Button fx:id="btnPrevious" maxWidth="-Infinity" onAction="#previousOnAction" prefWidth="120.0" styleClass="pagination-button" text="Previous" HBox.hgrow="ALWAYS">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </Button>
+                                          <Button fx:id="btnNext" maxWidth="-Infinity" onAction="#nextOnAction" prefWidth="120.0" styleClass="pagination-button" text="Next">
+                                             <cursor>
+                                                <Cursor fx:constant="HAND" />
+                                             </cursor>
+                                          </Button>
+                                       </children>
+                                    </HBox>
+                                 </children>
+                              </VBox>
+                           </children>
+                        </StackPane>
+                     </content>
+                  </Tab>
+                  <Tab text="Details">
+                     <content>
+                        <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" />
+                     </content>
+                  </Tab>
+               </tabs>
+               <cursor>
+                  <Cursor fx:constant="HAND" />
+               </cursor>
+            </TabPane>
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="20.0" />
+   </padding>
+</StackPane>

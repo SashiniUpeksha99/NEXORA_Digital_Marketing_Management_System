@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<StackPane maxHeight="1.7976931348623157E308" maxWidth="1.7976931348623157E308" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.ijse.nexora.controller.AddBudgetFormController">
+  <children>
+    <VBox spacing="12" styleClass="page-header">
+      <padding><Insets top="18" right="20" bottom="18" left="20" /></padding>
+      <children>
+        <VBox spacing="4"><children><Label styleClass="page-title" text="Add Budget" /><Label styleClass="page-subtitle" text="Budgets / Create a new record | Fields marked * are required" wrapText="true" /></children></VBox>
+        <TabPane fx:id="tabForm" styleClass="account-tabs" tabClosingPolicy="UNAVAILABLE" VBox.vgrow="ALWAYS"><tabs><Tab text="General"><content><ScrollPane fitToWidth="true" hbarPolicy="NEVER"><content><VBox spacing="16" styleClass="content-card" prefHeight="405"><padding><Insets top="18" right="18" bottom="18" left="18" /></padding><children><GridPane hgap="24" vgap="16" maxWidth="1.7976931348623157E308"><columnConstraints><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /><ColumnConstraints hgrow="ALWAYS" percentWidth="50" /></columnConstraints><children><VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="Campaign *" /><ComboBox fx:id="cmbCampaign" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select campaign" styleClass="filter-combo-add-user" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="0"><children><Label styleClass="field-label-add-user" text="Client *" /><ComboBox fx:id="cmbClient" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Select client" styleClass="filter-combo-add-user" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="1"><children><Label styleClass="field-label-add-user" text="Allocated budget *" /><TextField fx:id="txtAllocatedBudget" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter allocated budget" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="1"><children><Label styleClass="field-label-add-user" text="Agency fee *" /><TextField fx:id="txtAgencyFee" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter agency fee" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="2"><children><Label styleClass="field-label-add-user" text="Actual advertising spend" /><TextField fx:id="txtAdvertisingSpend" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter actual advertising spend" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="2"><children><Label styleClass="field-label-add-user" text="External content cost" /><TextField fx:id="txtExternalContentCost" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter external content cost" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="3"><children><Label styleClass="field-label-add-user" text="External design cost" /><TextField fx:id="txtExternalDesignCost" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter external design cost" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="3"><children><Label styleClass="field-label-add-user" text="Influencer cost" /><TextField fx:id="txtInfluencerCost" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter influencer cost" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="4"><children><Label styleClass="field-label-add-user" text="Other cost" /><TextField fx:id="txtOtherCost" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter other cost" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="4"><children><Label styleClass="field-label-add-user" text="Attributed sales revenue" /><TextField fx:id="txtAttributedRevenue" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter attributed sales revenue" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="0" GridPane.rowIndex="5"><children><Label styleClass="field-label-add-user" text="Attribution basis" /><TextField fx:id="txtAttributionBasis" maxWidth="1.7976931348623157E308" prefHeight="38" promptText="Enter attribution basis" styleClass="user-add-field" /></children></VBox>
+<VBox spacing="7" GridPane.columnIndex="1" GridPane.rowIndex="5"><children><Label styleClass="field-label-add-user" text="Notes" /><TextArea fx:id="txaNotes" maxWidth="1.7976931348623157E308" prefRowCount="2" promptText="Enter notes" styleClass="user-add-field" wrapText="true" /></children></VBox></children></GridPane></children></VBox></content></ScrollPane></content></Tab></tabs></TabPane>
+        <HBox alignment="CENTER_LEFT" spacing="12"><children><Button fx:id="btnCancel" onAction="#cancelOnAction" styleClass="secondary-button" text="Cancel" /><Region HBox.hgrow="ALWAYS" /><Label styleClass="page-subtitle" text="UI layout only; saving is connected later." /><Button fx:id="btnSave" onAction="#saveOnAction" styleClass="primary-button-user" style="-fx-text-fill: white; -fx-min-width: 100;" text="Save" /></children></HBox>
+      </children>
+    </VBox>
+  </children>
+</StackPane>
